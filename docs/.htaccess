@@ -1,0 +1,2 @@
+# Private folder: never served by Apache (needs AllowOverride, on by default in XAMPP htdocs).
+Require all denied

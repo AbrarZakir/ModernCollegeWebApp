@@ -1,0 +1,205 @@
+[
+  {
+    "file": "system/00-component-kit.svg",
+    "title": "Wireframe component kit",
+    "category": "System",
+    "width": 1440,
+    "height": 1120
+  },
+  {
+    "file": "system/00-navigation-map.svg",
+    "title": "Navigation & user flows",
+    "category": "System",
+    "width": 1440,
+    "height": 1320
+  },
+  {
+    "file": "desktop/01-home.svg",
+    "title": "Home",
+    "category": "Public",
+    "width": 1440,
+    "height": 2380
+  },
+  {
+    "file": "desktop/02-course-catalog.svg",
+    "title": "Course catalog",
+    "category": "Public",
+    "width": 1440,
+    "height": 1330
+  },
+  {
+    "file": "desktop/03-course-details.svg",
+    "title": "Course details",
+    "category": "Public",
+    "width": 1440,
+    "height": 1510
+  },
+  {
+    "file": "desktop/04-departments.svg",
+    "title": "Departments",
+    "category": "Public",
+    "width": 1440,
+    "height": 1200
+  },
+  {
+    "file": "desktop/05-department-details.svg",
+    "title": "Department details",
+    "category": "Public",
+    "width": 1440,
+    "height": 1580
+  },
+  {
+    "file": "desktop/06-faculty-directory.svg",
+    "title": "Faculty directory",
+    "category": "Public",
+    "width": 1440,
+    "height": 1280
+  },
+  {
+    "file": "desktop/07-news.svg",
+    "title": "News",
+    "category": "Public",
+    "width": 1440,
+    "height": 1370
+  },
+  {
+    "file": "desktop/08-news-article.svg",
+    "title": "News article",
+    "category": "Public",
+    "width": 1440,
+    "height": 1360
+  },
+  {
+    "file": "desktop/09-events.svg",
+    "title": "Events",
+    "category": "Public",
+    "width": 1440,
+    "height": 1370
+  },
+  {
+    "file": "desktop/10-event-details.svg",
+    "title": "Event details",
+    "category": "Public",
+    "width": 1440,
+    "height": 1360
+  },
+  {
+    "file": "desktop/11-campus-gallery.svg",
+    "title": "Campus gallery",
+    "category": "Public",
+    "width": 1440,
+    "height": 1390
+  },
+  {
+    "file": "desktop/12-achievements.svg",
+    "title": "Achievements",
+    "category": "Public",
+    "width": 1440,
+    "height": 1200
+  },
+  {
+    "file": "desktop/13-testimonials.svg",
+    "title": "Testimonials",
+    "category": "Public",
+    "width": 1440,
+    "height": 1200
+  },
+  {
+    "file": "desktop/14-admission-enquiry.svg",
+    "title": "Admission enquiry",
+    "category": "Public",
+    "width": 1440,
+    "height": 1330
+  },
+  {
+    "file": "desktop/15-enquiry-confirmation.svg",
+    "title": "Enquiry confirmation",
+    "category": "Public",
+    "width": 1440,
+    "height": 940
+  },
+  {
+    "file": "desktop/16-admin-login.svg",
+    "title": "Admin login",
+    "category": "Admin",
+    "width": 1440,
+    "height": 1000
+  },
+  {
+    "file": "desktop/17-admin-dashboard.svg",
+    "title": "Admin dashboard",
+    "category": "Admin",
+    "width": 1440,
+    "height": 1090
+  },
+  {
+    "file": "desktop/18-admin-enquiries.svg",
+    "title": "Enquiry list",
+    "category": "Admin",
+    "width": 1440,
+    "height": 1090
+  },
+  {
+    "file": "desktop/19-admin-enquiry-details.svg",
+    "title": "Enquiry details",
+    "category": "Admin",
+    "width": 1440,
+    "height": 1180
+  },
+  {
+    "file": "desktop/20-admin-content-list.svg",
+    "title": "Content management / courses",
+    "category": "Admin",
+    "width": 1440,
+    "height": 1060
+  },
+  {
+    "file": "desktop/21-admin-course-editor.svg",
+    "title": "Course editor",
+    "category": "Admin",
+    "width": 1440,
+    "height": 1630
+  },
+  {
+    "file": "desktop/22-admin-news-editor.svg",
+    "title": "News editor",
+    "category": "Admin",
+    "width": 1440,
+    "height": 1230
+  },
+  {
+    "file": "mobile/m01-home.svg",
+    "title": "Mobile / Home",
+    "category": "Mobile",
+    "width": 390,
+    "height": 2060
+  },
+  {
+    "file": "mobile/m02-course-catalog.svg",
+    "title": "Mobile / Course catalog",
+    "category": "Mobile",
+    "width": 390,
+    "height": 1380
+  },
+  {
+    "file": "mobile/m03-course-details.svg",
+    "title": "Mobile / Course details",
+    "category": "Mobile",
+    "width": 390,
+    "height": 1660
+  },
+  {
+    "file": "mobile/m04-admission-enquiry.svg",
+    "title": "Mobile / Admission enquiry",
+    "category": "Mobile",
+    "width": 390,
+    "height": 1650
+  },
+  {
+    "file": "mobile/m05-admin-enquiries.svg",
+    "title": "Mobile / Admin enquiries",
+    "category": "Mobile",
+    "width": 390,
+    "height": 1170
+  }
+]

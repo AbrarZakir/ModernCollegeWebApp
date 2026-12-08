@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+<title>Admin login</title>
+<desc>College website low-fidelity wireframe. Editable vector shapes and text.</desc>
+<rect width="1440" height="1000" fill="white"/>
+<g id="layer-0" data-name="Login background">
+<rect x="0" y="0" width="1440" height="1000" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-1" data-name="COLLEGE">
+<text x="120" y="81.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#202020">COLLEGE</text>
+</g>
+<g id="layer-2" data-name="← Public website">
+<text x="1150" y="77.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">← Public website</text>
+</g>
+<g id="layer-3" data-name="Admin login form">
+<rect x="460" y="180" width="520" height="590" rx="8" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-4" data-name="Administrator sign in">
+<text x="508" y="255.6" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202020">Administrator sign in</text>
+</g>
+<g id="layer-5" data-name="Manage college content and admission enquiries.">
+<text x="508" y="294.72" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#666666">Manage college content and admission enquiries.</text>
+</g>
+<g id="layer-6" data-name="Email address">
+<text x="508" y="370.88" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#202020">Email address</text>
+</g>
+<g id="layer-7" data-name="Field / Email address">
+<rect x="508" y="384" width="424" height="48" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-8" data-name="admin@example.com">
+<text x="522" y="412.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">admin@example.com</text>
+</g>
+<g id="layer-9" data-name="Password">
+<text x="508" y="482.88" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#202020">Password</text>
+</g>
+<g id="layer-10" data-name="Field / Password">
+<rect x="508" y="496" width="424" height="48" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-11" data-name="••••••••••••">
+<text x="522" y="524.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">••••••••••••</text>
+</g>
+<g id="layer-12" data-name="Button / Sign in">
+<rect x="508" y="600" width="424" height="48" rx="4" fill="#202020" stroke="#202020"/>
+</g>
+<g id="layer-13" data-name="Sign in">
+<text x="695.5" y="628.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Sign in</text>
+</g>
+<g id="layer-14" data-name="For authorized college staff.">
+<text x="508" y="698.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">For authorized college staff.</text>
+</g>
+</svg>

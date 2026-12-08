@@ -1,0 +1,15 @@
+{
+  "name": "College Wireframe Importer",
+  "id": "REPLACE_WITH_YOUR_FIGMA_ASSIGNED_ID",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

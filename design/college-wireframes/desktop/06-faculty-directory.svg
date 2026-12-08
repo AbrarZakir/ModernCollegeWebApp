@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1280" viewBox="0 0 1440 1280">
+<title>Faculty directory</title>
+<desc>College website low-fidelity wireframe. Editable vector shapes and text.</desc>
+<rect width="1440" height="1280" fill="white"/>
+<g id="layer-0" data-name="Utility bar">
+<rect x="0" y="0" width="1440" height="32" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-1" data-name="Admissions &amp; college information">
+<text x="120" y="20.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#202020">Admissions &amp; college information</text>
+</g>
+<g id="layer-2" data-name="Contact   |   Light / Dark">
+<text x="1120" y="20.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#202020">Contact   |   Light / Dark</text>
+</g>
+<g id="layer-3" data-name="COLLEGE">
+<text x="120" y="83.08" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#202020">COLLEGE</text>
+</g>
+<g id="layer-4" data-name="Home">
+<text x="390" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Home</text>
+</g>
+<g id="layer-5" data-name="Academics">
+<text x="478" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">Academics</text>
+</g>
+<g id="layer-6" data-name="Campus">
+<text x="602" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Campus</text>
+</g>
+<g id="layer-7" data-name="News &amp; events">
+<text x="706" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">News &amp; events</text>
+</g>
+<g id="layer-8" data-name="Contact">
+<text x="866" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Contact</text>
+</g>
+<g id="layer-9" data-name="Button / Admission enquiry">
+<rect x="1134" y="50" width="186" height="44" rx="4" fill="#202020" stroke="#202020"/>
+</g>
+<g id="layer-10" data-name="Admission enquiry">
+<text x="1161.0" y="76.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Admission enquiry</text>
+</g>
+<g id="layer-11" data-name="Divider">
+<rect x="0" y="112" width="1440" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-12" data-name="Home / Faculty">
+<text x="120" y="155.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Home / Faculty</text>
+</g>
+<g id="layer-13" data-name="Meet our faculty">
+<text x="120" y="217.12" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#202020">Meet our faculty</text>
+</g>
+<g id="layer-14" data-name="Learn about our academic community and their areas of expertise.">
+<text x="120" y="253.64" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#666666">Learn about our academic community and their areas of expertise.</text>
+</g>
+<g id="layer-15" data-name="Filter by department">
+<text x="120" y="322.88" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#202020">Filter by department</text>
+</g>
+<g id="layer-16" data-name="Field / Filter by department">
+<rect x="120" y="336" width="390" height="48" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-17" data-name="All departments">
+<text x="134" y="364.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">All departments</text>
+</g>
+<g id="layer-18" data-name="Select chevron">
+<line x1="480" y1="357" x2="486" y2="363" stroke="#666666"/>
+</g>
+<g id="layer-19" data-name="Select chevron">
+<line x1="486" y1="363" x2="492" y2="357" stroke="#666666"/>
+</g>
+<g id="layer-20" data-name="8 faculty members">
+<text x="120" y="439.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">8 faculty members</text>
+</g>
+<g id="layer-21" data-name="Faculty profile">
+<rect x="120" y="474" width="376" height="228" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-22" data-name="Portrait">
+<rect x="140" y="494" width="82" height="96" rx="0" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-23" data-name="Image diagonal">
+<line x1="140" y1="494" x2="222" y2="590" stroke="#C8C8C8"/>
+</g>
+<g id="layer-24" data-name="Image diagonal">
+<line x1="222" y1="494" x2="140" y2="590" stroke="#C8C8C8"/>
+</g>
+<g id="layer-25" data-name="Image label background">
+<rect x="150.0" y="527.0" width="62.0" height="30" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-26" data-name="Portrait">
+<text x="160.0" y="545.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Portrait</text>
+</g>
+<g id="layer-27" data-name="[Faculty name]">
+<text x="242" y="520.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#202020">[Faculty name]</text>
+</g>
+<g id="layer-28" data-name="[Designation]">
+<text x="242" y="551.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">[Designation]</text>
+</g>
+<g id="layer-29" data-name="[Department] · [Qualifications]">
+<text x="140" y="628.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">[Department] · [Qualifications]</text>
+</g>
+<g id="layer-30" data-name="[Specialization]">
+<text x="140" y="660.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Specialization]</text>
+</g>
+<g id="layer-31" data-name="[College email]">
+<text x="140" y="687.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[College email]</text>
+</g>
+<g id="layer-32" data-name="Faculty profile">
+<rect x="532" y="474" width="376" height="228" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-33" data-name="Portrait">
+<rect x="552" y="494" width="82" height="96" rx="0" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-34" data-name="Image diagonal">
+<line x1="552" y1="494" x2="634" y2="590" stroke="#C8C8C8"/>
+</g>
+<g id="layer-35" data-name="Image diagonal">
+<line x1="634" y1="494" x2="552" y2="590" stroke="#C8C8C8"/>
+</g>
+<g id="layer-36" data-name="Image label background">
+<rect x="562.0" y="527.0" width="62.0" height="30" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-37" data-name="Portrait">
+<text x="572.0" y="545.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Portrait</text>
+</g>
+<g id="layer-38" data-name="[Faculty name]">
+<text x="654" y="520.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#202020">[Faculty name]</text>
+</g>
+<g id="layer-39" data-name="[Designation]">
+<text x="654" y="551.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">[Designation]</text>
+</g>
+<g id="layer-40" data-name="[Department] · [Qualifications]">
+<text x="552" y="628.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">[Department] · [Qualifications]</text>
+</g>
+<g id="layer-41" data-name="[Specialization]">
+<text x="552" y="660.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Specialization]</text>
+</g>
+<g id="layer-42" data-name="[College email]">
+<text x="552" y="687.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[College email]</text>
+</g>
+<g id="layer-43" data-name="Faculty profile">
+<rect x="944" y="474" width="376" height="228" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-44" data-name="Portrait">
+<rect x="964" y="494" width="82" height="96" rx="0" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-45" data-name="Image diagonal">
+<line x1="964" y1="494" x2="1046" y2="590" stroke="#C8C8C8"/>
+</g>
+<g id="layer-46" data-name="Image diagonal">
+<line x1="1046" y1="494" x2="964" y2="590" stroke="#C8C8C8"/>
+</g>
+<g id="layer-47" data-name="Image label background">
+<rect x="974.0" y="527.0" width="62.0" height="30" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-48" data-name="Portrait">
+<text x="984.0" y="545.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Portrait</text>
+</g>
+<g id="layer-49" data-name="[Faculty name]">
+<text x="1066" y="520.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#202020">[Faculty name]</text>
+</g>
+<g id="layer-50" data-name="[Designation]">
+<text x="1066" y="551.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">[Designation]</text>
+</g>
+<g id="layer-51" data-name="[Department] · [Qualifications]">
+<text x="964" y="628.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">[Department] · [Qualifications]</text>
+</g>
+<g id="layer-52" data-name="[Specialization]">
+<text x="964" y="660.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Specialization]</text>
+</g>
+<g id="layer-53" data-name="[College email]">
+<text x="964" y="687.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[College email]</text>
+</g>
+<g id="layer-54" data-name="Faculty profile">
+<rect x="120" y="738" width="376" height="228" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-55" data-name="Portrait">
+<rect x="140" y="758" width="82" height="96" rx="0" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-56" data-name="Image diagonal">
+<line x1="140" y1="758" x2="222" y2="854" stroke="#C8C8C8"/>
+</g>
+<g id="layer-57" data-name="Image diagonal">
+<line x1="222" y1="758" x2="140" y2="854" stroke="#C8C8C8"/>
+</g>
+<g id="layer-58" data-name="Image label background">
+<rect x="150.0" y="791.0" width="62.0" height="30" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-59" data-name="Portrait">
+<text x="160.0" y="809.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Portrait</text>
+</g>
+<g id="layer-60" data-name="[Faculty name]">
+<text x="242" y="784.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#202020">[Faculty name]</text>
+</g>
+<g id="layer-61" data-name="[Designation]">
+<text x="242" y="815.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">[Designation]</text>
+</g>
+<g id="layer-62" data-name="[Department] · [Qualifications]">
+<text x="140" y="892.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">[Department] · [Qualifications]</text>
+</g>
+<g id="layer-63" data-name="[Specialization]">
+<text x="140" y="924.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Specialization]</text>
+</g>
+<g id="layer-64" data-name="[College email]">
+<text x="140" y="951.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[College email]</text>
+</g>
+<g id="layer-65" data-name="Faculty profile">
+<rect x="532" y="738" width="376" height="228" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-66" data-name="Portrait">
+<rect x="552" y="758" width="82" height="96" rx="0" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-67" data-name="Image diagonal">
+<line x1="552" y1="758" x2="634" y2="854" stroke="#C8C8C8"/>
+</g>
+<g id="layer-68" data-name="Image diagonal">
+<line x1="634" y1="758" x2="552" y2="854" stroke="#C8C8C8"/>
+</g>
+<g id="layer-69" data-name="Image label background">
+<rect x="562.0" y="791.0" width="62.0" height="30" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-70" data-name="Portrait">
+<text x="572.0" y="809.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Portrait</text>
+</g>
+<g id="layer-71" data-name="[Faculty name]">
+<text x="654" y="784.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#202020">[Faculty name]</text>
+</g>
+<g id="layer-72" data-name="[Designation]">
+<text x="654" y="815.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">[Designation]</text>
+</g>
+<g id="layer-73" data-name="[Department] · [Qualifications]">
+<text x="552" y="892.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">[Department] · [Qualifications]</text>
+</g>
+<g id="layer-74" data-name="[Specialization]">
+<text x="552" y="924.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Specialization]</text>
+</g>
+<g id="layer-75" data-name="[College email]">
+<text x="552" y="951.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[College email]</text>
+</g>
+<g id="layer-76" data-name="Faculty profile">
+<rect x="944" y="738" width="376" height="228" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-77" data-name="Portrait">
+<rect x="964" y="758" width="82" height="96" rx="0" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-78" data-name="Image diagonal">
+<line x1="964" y1="758" x2="1046" y2="854" stroke="#C8C8C8"/>
+</g>
+<g id="layer-79" data-name="Image diagonal">
+<line x1="1046" y1="758" x2="964" y2="854" stroke="#C8C8C8"/>
+</g>
+<g id="layer-80" data-name="Image label background">
+<rect x="974.0" y="791.0" width="62.0" height="30" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-81" data-name="Portrait">
+<text x="984.0" y="809.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Portrait</text>
+</g>
+<g id="layer-82" data-name="[Faculty name]">
+<text x="1066" y="784.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#202020">[Faculty name]</text>
+</g>
+<g id="layer-83" data-name="[Designation]">
+<text x="1066" y="815.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">[Designation]</text>
+</g>
+<g id="layer-84" data-name="[Department] · [Qualifications]">
+<text x="964" y="892.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">[Department] · [Qualifications]</text>
+</g>
+<g id="layer-85" data-name="[Specialization]">
+<text x="964" y="924.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Specialization]</text>
+</g>
+<g id="layer-86" data-name="[College email]">
+<text x="964" y="951.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[College email]</text>
+</g>
+<g id="layer-87" data-name="Footer">
+<rect x="0" y="1080" width="1440" height="200" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-88" data-name="COLLEGE">
+<text x="120" y="1129.32" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#202020">COLLEGE</text>
+</g>
+<g id="layer-89" data-name="A place to learn, explore and build your future.">
+<text x="120" y="1162.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">A place to learn, explore and build your future.</text>
+</g>
+<g id="layer-90" data-name="Explore">
+<text x="540" y="1126.72" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#202020">Explore</text>
+</g>
+<g id="layer-91" data-name="Courses   Departments   Faculty">
+<text x="540" y="1161.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">Courses   Departments   Faculty</text>
+</g>
+<g id="layer-92" data-name="Gallery   News   Events">
+<text x="540" y="1191.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">Gallery   News   Events</text>
+</g>
+<g id="layer-93" data-name="Get in touch">
+<text x="980" y="1126.72" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#202020">Get in touch</text>
+</g>
+<g id="layer-94" data-name="[College email]">
+<text x="980" y="1161.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[College email]</text>
+</g>
+<g id="layer-95" data-name="[Phone]  |  [Campus address]">
+<text x="980" y="1191.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Phone]  |  [Campus address]</text>
+</g>
+<g id="layer-96" data-name="Divider">
+<rect x="120" y="1225" width="1200" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-97" data-name="© College website   ·   Privacy">
+<text x="120" y="1256.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666">© College website   ·   Privacy</text>
+</g>
+</svg>

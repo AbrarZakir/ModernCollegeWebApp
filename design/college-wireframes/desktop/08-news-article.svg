@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1360" viewBox="0 0 1440 1360">
+<title>News article</title>
+<desc>College website low-fidelity wireframe. Editable vector shapes and text.</desc>
+<rect width="1440" height="1360" fill="white"/>
+<g id="layer-0" data-name="Utility bar">
+<rect x="0" y="0" width="1440" height="32" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-1" data-name="Admissions &amp; college information">
+<text x="120" y="20.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#202020">Admissions &amp; college information</text>
+</g>
+<g id="layer-2" data-name="Contact   |   Light / Dark">
+<text x="1120" y="20.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#202020">Contact   |   Light / Dark</text>
+</g>
+<g id="layer-3" data-name="COLLEGE">
+<text x="120" y="83.08" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#202020">COLLEGE</text>
+</g>
+<g id="layer-4" data-name="Home">
+<text x="390" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Home</text>
+</g>
+<g id="layer-5" data-name="Academics">
+<text x="478" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Academics</text>
+</g>
+<g id="layer-6" data-name="Campus">
+<text x="602" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Campus</text>
+</g>
+<g id="layer-7" data-name="News &amp; events">
+<text x="706" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">News &amp; events</text>
+</g>
+<g id="layer-8" data-name="Contact">
+<text x="866" y="79.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Contact</text>
+</g>
+<g id="layer-9" data-name="Button / Admission enquiry">
+<rect x="1134" y="50" width="186" height="44" rx="4" fill="#202020" stroke="#202020"/>
+</g>
+<g id="layer-10" data-name="Admission enquiry">
+<text x="1161.0" y="76.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Admission enquiry</text>
+</g>
+<g id="layer-11" data-name="Divider">
+<rect x="0" y="112" width="1440" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-12" data-name="Home / News / Details">
+<text x="120" y="155.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Home / News / Details</text>
+</g>
+<g id="layer-13" data-name="College announcement title">
+<text x="120" y="217.12" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#202020">College announcement title</text>
+</g>
+<g id="layer-14" data-name="[Published date] · College administration">
+<text x="120" y="253.64" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#666666">[Published date] · College administration</text>
+</g>
+<g id="layer-15" data-name="Article cover image">
+<rect x="120" y="324" width="1200" height="364" rx="0" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-16" data-name="Image diagonal">
+<line x1="120" y1="324" x2="1320" y2="688" stroke="#C8C8C8"/>
+</g>
+<g id="layer-17" data-name="Image diagonal">
+<line x1="1320" y1="324" x2="120" y2="688" stroke="#C8C8C8"/>
+</g>
+<g id="layer-18" data-name="Image label background">
+<rect x="654.0" y="491.0" width="132.0" height="30" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-19" data-name="Article cover image">
+<text x="664.0" y="509.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Article cover image</text>
+</g>
+<g id="layer-20" data-name="Article introduction">
+<text x="120" y="769.76" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#202020">Article introduction</text>
+</g>
+<g id="layer-21" data-name="[Article body with clear paragraphs, supporting details and college announcements.]">
+<text x="120" y="814.56" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#666666">[Article body with clear paragraphs, supporting details and college announcements.]</text>
+</g>
+<g id="layer-22" data-name="[Additional content continues here. Use readable paragraph widths and clear section headings.]">
+<text x="120" y="918.56" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#666666">[Additional content continues here. Use readable paragraph widths and clear section headings.]</text>
+</g>
+<g id="layer-23" data-name="More college news">
+<text x="968" y="774.24" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#202020">More college news</text>
+</g>
+<g id="layer-24" data-name="[Related published article title]">
+<text x="968" y="824.56" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#666666">[Related published article title]</text>
+</g>
+<g id="layer-25" data-name="Button / Back to news">
+<rect x="120" y="1054" width="180" height="44" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-26" data-name="Back to news">
+<text x="163.0" y="1080.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">Back to news</text>
+</g>
+<g id="layer-27" data-name="Footer">
+<rect x="0" y="1160" width="1440" height="200" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-28" data-name="COLLEGE">
+<text x="120" y="1209.32" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#202020">COLLEGE</text>
+</g>
+<g id="layer-29" data-name="A place to learn, explore and build your future.">
+<text x="120" y="1242.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">A place to learn, explore and build your future.</text>
+</g>
+<g id="layer-30" data-name="Explore">
+<text x="540" y="1206.72" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#202020">Explore</text>
+</g>
+<g id="layer-31" data-name="Courses   Departments   Faculty">
+<text x="540" y="1241.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">Courses   Departments   Faculty</text>
+</g>
+<g id="layer-32" data-name="Gallery   News   Events">
+<text x="540" y="1271.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">Gallery   News   Events</text>
+</g>
+<g id="layer-33" data-name="Get in touch">
+<text x="980" y="1206.72" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#202020">Get in touch</text>
+</g>
+<g id="layer-34" data-name="[College email]">
+<text x="980" y="1241.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[College email]</text>
+</g>
+<g id="layer-35" data-name="[Phone]  |  [Campus address]">
+<text x="980" y="1271.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Phone]  |  [Campus address]</text>
+</g>
+<g id="layer-36" data-name="Divider">
+<rect x="120" y="1305" width="1200" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-37" data-name="© College website   ·   Privacy">
+<text x="120" y="1336.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666">© College website   ·   Privacy</text>
+</g>
+</svg>

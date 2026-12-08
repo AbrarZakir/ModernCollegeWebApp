@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1660" viewBox="0 0 390 1660">
+<title>Mobile / Course details</title>
+<desc>College website low-fidelity wireframe. Editable vector shapes and text.</desc>
+<rect width="390" height="1660" fill="white"/>
+<g id="layer-0" data-name="COLLEGE">
+<text x="20" y="45.32" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#202020">COLLEGE</text>
+</g>
+<g id="layer-1" data-name="Menu">
+<text x="280" y="44.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">Menu</text>
+</g>
+<g id="layer-2" data-name="Menu icon">
+<rect x="342" y="31" width="22" height="2" rx="0" fill="#202020"/>
+</g>
+<g id="layer-3" data-name="Menu icon">
+<rect x="342" y="38" width="22" height="2" rx="0" fill="#202020"/>
+</g>
+<g id="layer-4" data-name="Menu icon">
+<rect x="342" y="45" width="22" height="2" rx="0" fill="#202020"/>
+</g>
+<g id="layer-5" data-name="Divider">
+<rect x="0" y="78" width="390" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-6" data-name="Courses / Computer Science">
+<text x="20" y="121.96000000000001" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Courses / Computer Science</text>
+</g>
+<g id="layer-7" data-name="Computer Science">
+<text x="20" y="180.52" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#202020">Computer Science</text>
+</g>
+<g id="layer-8" data-name="Science &amp; Technology">
+<text x="20" y="215.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">Science &amp; Technology</text>
+</g>
+<g id="layer-9" data-name="Course image">
+<rect x="20" y="252" width="350" height="200" rx="0" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-10" data-name="Image diagonal">
+<line x1="20" y1="252" x2="370" y2="452" stroke="#C8C8C8"/>
+</g>
+<g id="layer-11" data-name="Image diagonal">
+<line x1="370" y1="252" x2="20" y2="452" stroke="#C8C8C8"/>
+</g>
+<g id="layer-12" data-name="Image label background">
+<rect x="145.0" y="337.0" width="100.0" height="30" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-13" data-name="Course image">
+<text x="155.0" y="355.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">Course image</text>
+</g>
+<g id="layer-14" data-name="Course summary">
+<rect x="20" y="484" width="350" height="398" rx="6" fill="#F2F2F2"/>
+</g>
+<g id="layer-15" data-name="At a glance">
+<text x="40" y="532.08" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#202020">At a glance</text>
+</g>
+<g id="layer-16" data-name="Duration: 4 years">
+<text x="40" y="577.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Duration: 4 years</text>
+</g>
+<g id="layer-17" data-name="Qualification: Bachelor degree">
+<text x="40" y="617.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Qualification: Bachelor degree</text>
+</g>
+<g id="layer-18" data-name="Fee: [Amount] / [Basis]">
+<text x="40" y="657.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Fee: [Amount] / [Basis]</text>
+</g>
+<g id="layer-19" data-name="Advertised intake: [Capacity]">
+<text x="40" y="697.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Advertised intake: [Capacity]</text>
+</g>
+<g id="layer-20" data-name="Eligibility: [Requirements]">
+<text x="40" y="737.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Eligibility: [Requirements]</text>
+</g>
+<g id="layer-21" data-name="Button / Enquire about this course">
+<rect x="40" y="794" width="310" height="48" rx="4" fill="#202020" stroke="#202020"/>
+</g>
+<g id="layer-22" data-name="Enquire about this course">
+<text x="104.5" y="822.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Enquire about this course</text>
+</g>
+<g id="layer-23" data-name="Overview">
+<text x="20" y="953.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#202020">Overview</text>
+</g>
+<g id="layer-24" data-name="[Course overview, learning approach and">
+<text x="20" y="995.64" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#666666">[Course overview, learning approach and</text>
+</g>
+<g id="layer-25" data-name="academic focus.]">
+<text x="20" y="1020.64" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#666666">academic focus.]</text>
+</g>
+<g id="layer-26" data-name="What you will study">
+<text x="20" y="1113.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#202020">What you will study</text>
+</g>
+<g id="layer-27" data-name="[Subjects and key areas of study.]">
+<text x="20" y="1155.64" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#666666">[Subjects and key areas of study.]</text>
+</g>
+<g id="layer-28" data-name="Career pathways">
+<text x="20" y="1263.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#202020">Career pathways</text>
+</g>
+<g id="layer-29" data-name="[Career options and further study.]">
+<text x="20" y="1305.64" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#666666">[Career options and further study.]</text>
+</g>
+<g id="layer-30" data-name="Mobile footer">
+<rect x="0" y="1478" width="390" height="182" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-31" data-name="COLLEGE">
+<text x="20" y="1520.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#202020">COLLEGE</text>
+</g>
+<g id="layer-32" data-name="Contact  ·  Courses  ·  Campus">
+<text x="20" y="1553.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">Contact  ·  Courses  ·  Campus</text>
+</g>
+<g id="layer-33" data-name="[Email]  |  [Phone]">
+<text x="20" y="1585.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">[Email]  |  [Phone]</text>
+</g>
+<g id="layer-34" data-name="© College website">
+<text x="20" y="1619.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666">© College website</text>
+</g>
+</svg>

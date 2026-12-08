@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Illustration of the main college building">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e9e9"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="980" cy="150" r="70" fill="#ffffff"/>
+  <rect y="610" width="1200" height="190" fill="#d6d6d6"/>
+  <path d="M0 640h1200v20H0z" fill="#c4c4c4"/>
+  <!-- main building -->
+  <rect x="300" y="300" width="600" height="320" fill="#bdbdbd"/>
+  <path d="M270 300 600 160l330 140z" fill="#8f8f8f"/>
+  <rect x="270" y="296" width="660" height="18" fill="#a3a3a3"/>
+  <g fill="#e4e4e4">
+    <rect x="340" y="340" width="34" height="250"/><rect x="420" y="340" width="34" height="250"/>
+    <rect x="500" y="340" width="34" height="250"/><rect x="666" y="340" width="34" height="250"/>
+    <rect x="746" y="340" width="34" height="250"/><rect x="826" y="340" width="34" height="250"/>
+  </g>
+  <rect x="560" y="450" width="80" height="170" rx="40" fill="#6f6f6f"/>
+  <circle cx="600" cy="240" r="26" fill="#e4e4e4"/>
+  <rect x="280" y="600" width="640" height="24" fill="#a8a8a8"/>
+  <!-- wings -->
+  <rect x="90" y="400" width="200" height="220" fill="#cacaca"/>
+  <rect x="910" y="400" width="200" height="220" fill="#cacaca"/>
+  <g fill="#f1f1f1">
+    <rect x="120" y="440" width="50" height="60"/><rect x="210" y="440" width="50" height="60"/>
+    <rect x="120" y="530" width="50" height="60"/><rect x="210" y="530" width="50" height="60"/>
+    <rect x="940" y="440" width="50" height="60"/><rect x="1030" y="440" width="50" height="60"/>
+    <rect x="940" y="530" width="50" height="60"/><rect x="1030" y="530" width="50" height="60"/>
+  </g>
+  <!-- trees -->
+  <g fill="#9a9a9a"><circle cx="60" cy="560" r="55"/><circle cx="1150" cy="560" r="55"/></g>
+  <g fill="#7a7a7a"><rect x="54" y="590" width="12" height="40"/><rect x="1144" y="590" width="12" height="40"/></g>
+  <path d="M520 800 570 624h60l50 176z" fill="#e8e8e8"/>
+</svg>

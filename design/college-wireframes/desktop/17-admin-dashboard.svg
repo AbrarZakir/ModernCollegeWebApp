@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1090" viewBox="0 0 1440 1090">
+<title>Admin dashboard</title>
+<desc>College website low-fidelity wireframe. Editable vector shapes and text.</desc>
+<rect width="1440" height="1090" fill="white"/>
+<g id="layer-0" data-name="Admin sidebar">
+<rect x="0" y="0" width="248" height="1090" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-1" data-name="COLLEGE / ADMIN">
+<text x="28" y="47.480000000000004" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#202020">COLLEGE / ADMIN</text>
+</g>
+<g id="layer-2" data-name="Active navigation">
+<rect x="16" y="108" width="216" height="42" rx="4" fill="#202020"/>
+</g>
+<g id="layer-3" data-name="Dashboard">
+<text x="30" y="131.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Dashboard</text>
+</g>
+<g id="layer-4" data-name="Departments">
+<text x="30" y="179.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Departments</text>
+</g>
+<g id="layer-5" data-name="Courses">
+<text x="30" y="227.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Courses</text>
+</g>
+<g id="layer-6" data-name="Faculty">
+<text x="30" y="275.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Faculty</text>
+</g>
+<g id="layer-7" data-name="Admission enquiries">
+<text x="30" y="323.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Admission enquiries</text>
+</g>
+<g id="layer-8" data-name="News">
+<text x="30" y="371.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">News</text>
+</g>
+<g id="layer-9" data-name="Events">
+<text x="30" y="419.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Events</text>
+</g>
+<g id="layer-10" data-name="Gallery">
+<text x="30" y="467.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Gallery</text>
+</g>
+<g id="layer-11" data-name="Testimonials">
+<text x="30" y="515.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Testimonials</text>
+</g>
+<g id="layer-12" data-name="Achievements">
+<text x="30" y="563.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Achievements</text>
+</g>
+<g id="layer-13" data-name="View public website">
+<text x="30" y="1014.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">View public website</text>
+</g>
+<g id="layer-14" data-name="Log out">
+<text x="30" y="1052.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">Log out</text>
+</g>
+<g id="layer-15" data-name="Administration">
+<text x="288" y="40.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">Administration</text>
+</g>
+<g id="layer-16" data-name="Administrator">
+<text x="1212" y="40.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#202020">Administrator</text>
+</g>
+<g id="layer-17" data-name="Divider">
+<rect x="248" y="76" width="1192" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-18" data-name="Dashboard">
+<text x="288" y="141.44" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#202020">Dashboard</text>
+</g>
+<g id="layer-19" data-name="An overview of college content and admissions activity.">
+<text x="288" y="175.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">An overview of college content and admissions activity.</text>
+</g>
+<g id="layer-20" data-name="Total enquiries">
+<rect x="288" y="224" width="256" height="126" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-21" data-name="Total enquiries">
+<text x="308" y="258.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">Total enquiries</text>
+</g>
+<g id="layer-22" data-name="[Total]">
+<text x="308" y="310.6" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202020">[Total]</text>
+</g>
+<g id="layer-23" data-name="Active courses">
+<rect x="568" y="224" width="256" height="126" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-24" data-name="Active courses">
+<text x="588" y="258.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">Active courses</text>
+</g>
+<g id="layer-25" data-name="[Count]">
+<text x="588" y="310.6" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202020">[Count]</text>
+</g>
+<g id="layer-26" data-name="Published news">
+<rect x="848" y="224" width="256" height="126" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-27" data-name="Published news">
+<text x="868" y="258.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">Published news</text>
+</g>
+<g id="layer-28" data-name="[Count]">
+<text x="868" y="310.6" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202020">[Count]</text>
+</g>
+<g id="layer-29" data-name="Upcoming events">
+<rect x="1128" y="224" width="256" height="126" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-30" data-name="Upcoming events">
+<text x="1148" y="258.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">Upcoming events</text>
+</g>
+<g id="layer-31" data-name="[Count]">
+<text x="1148" y="310.6" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#202020">[Count]</text>
+</g>
+<g id="layer-32" data-name="Enquiry follow-up">
+<text x="288" y="419.16" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#202020">Enquiry follow-up</text>
+</g>
+<g id="layer-33" data-name="Enquiry status New">
+<rect x="288" y="450" width="348" height="82" rx="4" fill="#F2F2F2"/>
+</g>
+<g id="layer-34" data-name="New">
+<text x="306" y="488.72" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#202020">New</text>
+</g>
+<g id="layer-35" data-name="[Count]">
+<text x="520" y="490.56" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#202020">[Count]</text>
+</g>
+<g id="layer-36" data-name="Enquiry status Contacted">
+<rect x="662" y="450" width="348" height="82" rx="4" fill="#F2F2F2"/>
+</g>
+<g id="layer-37" data-name="Contacted">
+<text x="680" y="488.72" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#202020">Contacted</text>
+</g>
+<g id="layer-38" data-name="[Count]">
+<text x="894" y="490.56" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#202020">[Count]</text>
+</g>
+<g id="layer-39" data-name="Enquiry status Closed">
+<rect x="1036" y="450" width="348" height="82" rx="4" fill="#F2F2F2"/>
+</g>
+<g id="layer-40" data-name="Closed">
+<text x="1054" y="488.72" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#202020">Closed</text>
+</g>
+<g id="layer-41" data-name="[Count]">
+<text x="1268" y="490.56" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#202020">[Count]</text>
+</g>
+<g id="layer-42" data-name="Recent admission enquiries">
+<text x="288" y="615.16" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#202020">Recent admission enquiries</text>
+</g>
+<g id="layer-43" data-name="Button / View all">
+<rect x="1210" y="584" width="190" height="44" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-44" data-name="View all">
+<text x="1278.0" y="610.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">View all</text>
+</g>
+<g id="layer-45" data-name="Table header">
+<rect x="288" y="656" width="1112" height="46" rx="0" fill="#F2F2F2"/>
+</g>
+<g id="layer-46" data-name="Student">
+<text x="302" y="682.96" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#202020">Student</text>
+</g>
+<g id="layer-47" data-name="Course">
+<text x="554" y="682.96" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#202020">Course</text>
+</g>
+<g id="layer-48" data-name="Status">
+<text x="824" y="682.96" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#202020">Status</text>
+</g>
+<g id="layer-49" data-name="Received">
+<text x="1014" y="682.96" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#202020">Received</text>
+</g>
+<g id="layer-50" data-name="Action">
+<text x="1226" y="682.96" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#202020">Action</text>
+</g>
+<g id="layer-51" data-name="Demo Student 1">
+<text x="302" y="736.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">Demo Student 1</text>
+</g>
+<g id="layer-52" data-name="Computer Science">
+<text x="554" y="736.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">Computer Science</text>
+</g>
+<g id="layer-53" data-name="New">
+<text x="824" y="736.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">New</text>
+</g>
+<g id="layer-54" data-name="[Submission date]">
+<text x="1014" y="736.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[Submission date]</text>
+</g>
+<g id="layer-55" data-name="View enquiry →">
+<text x="1226" y="736.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">View enquiry →</text>
+</g>
+<g id="layer-56" data-name="Divider">
+<rect x="288" y="765" width="1112" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-57" data-name="Demo Student 2">
+<text x="302" y="800.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">Demo Student 2</text>
+</g>
+<g id="layer-58" data-name="English">
+<text x="554" y="800.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">English</text>
+</g>
+<g id="layer-59" data-name="Contacted">
+<text x="824" y="800.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">Contacted</text>
+</g>
+<g id="layer-60" data-name="[Submission date]">
+<text x="1014" y="800.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[Submission date]</text>
+</g>
+<g id="layer-61" data-name="View enquiry →">
+<text x="1226" y="800.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">View enquiry →</text>
+</g>
+<g id="layer-62" data-name="Divider">
+<rect x="288" y="829" width="1112" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-63" data-name="Demo Student 3">
+<text x="302" y="864.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">Demo Student 3</text>
+</g>
+<g id="layer-64" data-name="Computer Science">
+<text x="554" y="864.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">Computer Science</text>
+</g>
+<g id="layer-65" data-name="Closed">
+<text x="824" y="864.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">Closed</text>
+</g>
+<g id="layer-66" data-name="[Submission date]">
+<text x="1014" y="864.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[Submission date]</text>
+</g>
+<g id="layer-67" data-name="View enquiry →">
+<text x="1226" y="864.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">View enquiry →</text>
+</g>
+<g id="layer-68" data-name="Divider">
+<rect x="288" y="893" width="1112" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-69" data-name="Demo Student 4">
+<text x="302" y="928.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">Demo Student 4</text>
+</g>
+<g id="layer-70" data-name="English">
+<text x="554" y="928.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">English</text>
+</g>
+<g id="layer-71" data-name="New">
+<text x="824" y="928.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">New</text>
+</g>
+<g id="layer-72" data-name="[Submission date]">
+<text x="1014" y="928.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">[Submission date]</text>
+</g>
+<g id="layer-73" data-name="View enquiry →">
+<text x="1226" y="928.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#202020">View enquiry →</text>
+</g>
+<g id="layer-74" data-name="Divider">
+<rect x="288" y="957" width="1112" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+</svg>

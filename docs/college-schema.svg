@@ -1,0 +1,952 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4280" height="2326" viewBox="0 0 4280 2326">
+<title>College website relational database schema</title>
+<desc>14 tables with all columns, SQL types, keys and foreign-key targets. Users have the role admin or user.</desc>
+<rect width="4280" height="2326" fill="#f5f8fc"/>
+<text x="65" y="50" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">COLLEGE WEBSITE</text>
+<text x="65" y="86" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">Relational Database Schema</text>
+<text x="65" y="158" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">college_website  |  14 tables  |  MariaDB / XAMPP  |  InnoDB  |  utf8mb4  |  Roles: admin, user</text>
+<rect x="65" y="214" width="26" height="26" rx="4" fill="#6b3a8c" stroke="none" stroke-width="2"/>
+<text x="101" y="216" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">Accounts</text>
+<rect x="253.0" y="214" width="26" height="26" rx="4" fill="#174c83" stroke="none" stroke-width="2"/>
+<text x="289.0" y="216" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">Academics</text>
+<rect x="458.0" y="214" width="26" height="26" rx="4" fill="#0b6e73" stroke="none" stroke-width="2"/>
+<text x="494.0" y="216" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">Admissions</text>
+<rect x="671.0" y="214" width="26" height="26" rx="4" fill="#3d5a80" stroke="none" stroke-width="2"/>
+<text x="707.0" y="216" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">Public content</text>
+<rect x="909.0" y="214" width="26" height="26" rx="4" fill="#5c6670" stroke="none" stroke-width="2"/>
+<text x="945.0" y="216" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">Settings</text>
+<text x="3495.015625" y="216" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">PK primary key    FK foreign key (→ table.id)    UQ unique    NULL optional</text>
+<rect x="65" y="290" width="650" height="468" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="65" y="290" width="650" height="54" rx="0" fill="#6b3a8c" stroke="none" stroke-width="2"/>
+<text x="85" y="303" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">users</text>
+<rect x="66" y="344" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="79" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="135" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="410" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="66" y="378" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="65" y1="378" x2="715" y2="378" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="135" y="387" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="410" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="66" y="416" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="416" x2="715" y2="416" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="425" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">full_name</text>
+<text x="410" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(100)</text>
+<rect x="66" y="454" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="65" y1="454" x2="715" y2="454" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">UQ</text>
+<text x="135" y="463" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">email</text>
+<text x="410" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(254)</text>
+<rect x="66" y="492" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="492" x2="715" y2="492" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="501" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">phone</text>
+<text x="410" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(30)</text>
+<text x="657" y="503" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="65" y1="530" x2="715" y2="530" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="539" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">password_hash</text>
+<text x="410" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<rect x="66" y="568" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="568" x2="715" y2="568" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="577" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">role</text>
+<text x="410" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<line x1="65" y1="606" x2="715" y2="606" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="615" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_active</text>
+<text x="410" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<rect x="66" y="644" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="644" x2="715" y2="644" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="653" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">last_login_at</text>
+<text x="410" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">DATETIME</text>
+<text x="657" y="655" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="65" y1="682" x2="715" y2="682" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="691" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="410" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="66" y="720" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="720" x2="715" y2="720" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="729" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="410" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="65" y="802" width="650" height="316" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="65" y="802" width="650" height="54" rx="0" fill="#6b3a8c" stroke="none" stroke-width="2"/>
+<text x="85" y="815" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">password_resets</text>
+<rect x="66" y="856" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="79" y="864" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="135" y="864" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="410" y="864" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="66" y="890" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="65" y1="890" x2="715" y2="890" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="900" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="135" y="899" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="410" y="900" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="66" y="928" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="65" y1="928" x2="715" y2="928" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="938" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="135" y="937" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">user_id</text>
+<text x="410" y="938" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="66" y="966" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="65" y1="966" x2="715" y2="966" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="976" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">UQ</text>
+<text x="135" y="975" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">token_hash</text>
+<text x="410" y="976" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">CHAR(64)</text>
+<rect x="66" y="1004" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1004" x2="715" y2="1004" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1013" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">expires_at</text>
+<text x="410" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">DATETIME</text>
+<line x1="65" y1="1042" x2="715" y2="1042" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1051" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">used_at</text>
+<text x="410" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">DATETIME</text>
+<text x="657" y="1053" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="66" y="1080" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1080" x2="715" y2="1080" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1089" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="410" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="65" y="1162" width="650" height="278" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="65" y="1162" width="650" height="54" rx="0" fill="#5c6670" stroke="none" stroke-width="2"/>
+<text x="85" y="1175" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">site_settings</text>
+<rect x="66" y="1216" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="79" y="1224" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="135" y="1224" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="410" y="1224" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="66" y="1250" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1250" x2="715" y2="1250" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1260" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="135" y="1259" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">setting_key</text>
+<text x="410" y="1260" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(60)</text>
+<rect x="66" y="1288" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1288" x2="715" y2="1288" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1298" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1297" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">setting_value</text>
+<text x="410" y="1298" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<line x1="65" y1="1326" x2="715" y2="1326" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1336" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1335" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">label</text>
+<text x="410" y="1336" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(150)</text>
+<rect x="66" y="1364" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1364" x2="715" y2="1364" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1374" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="135" y="1373" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="410" y="1374" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="657" y="1375" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="65" y1="1402" x2="715" y2="1402" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1412" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1411" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="410" y="1412" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="65" y="1484" width="650" height="582" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="65" y="1484" width="650" height="54" rx="0" fill="#3d5a80" stroke="none" stroke-width="2"/>
+<text x="85" y="1497" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">hero_slides</text>
+<rect x="66" y="1538" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="79" y="1546" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="135" y="1546" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="410" y="1546" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="66" y="1572" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1572" x2="715" y2="1572" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1582" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="135" y="1581" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="410" y="1582" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="66" y="1610" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1610" x2="715" y2="1610" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1620" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1619" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">heading</text>
+<text x="410" y="1620" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(120)</text>
+<line x1="65" y1="1648" x2="715" y2="1648" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1658" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1657" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">subheading</text>
+<text x="410" y="1658" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="657" y="1659" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="66" y="1686" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1686" x2="715" y2="1686" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1696" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1695" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">image_path</text>
+<text x="410" y="1696" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<line x1="65" y1="1724" x2="715" y2="1724" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1734" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1733" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">alt_text</text>
+<text x="410" y="1734" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<rect x="66" y="1762" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1762" x2="715" y2="1762" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1772" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1771" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">cta_label</text>
+<text x="410" y="1772" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(40)</text>
+<text x="657" y="1773" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="65" y1="1800" x2="715" y2="1800" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1810" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1809" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">cta_url</text>
+<text x="410" y="1810" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="657" y="1811" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="66" y="1838" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1838" x2="715" y2="1838" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1848" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1847" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">display_order</text>
+<text x="410" y="1848" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">SMALLINT UNSIGNED</text>
+<line x1="65" y1="1876" x2="715" y2="1876" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1886" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1885" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_active</text>
+<text x="410" y="1886" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<rect x="66" y="1914" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1914" x2="715" y2="1914" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1924" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="135" y="1923" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="410" y="1924" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="66" y="1952" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1952" x2="715" y2="1952" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="1962" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="135" y="1961" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="410" y="1962" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="657" y="1963" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="66" y="1990" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="65" y1="1990" x2="715" y2="1990" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="2000" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="1999" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="410" y="2000" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<line x1="65" y1="2028" x2="715" y2="2028" stroke="#d8e2ed" stroke-width="1"/>
+<text x="79" y="2038" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="135" y="2037" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="410" y="2038" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="765" y="290" width="650" height="544" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="765" y="290" width="650" height="54" rx="0" fill="#174c83" stroke="none" stroke-width="2"/>
+<text x="785" y="303" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">departments</text>
+<rect x="766" y="344" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="779" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="835" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="1110" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="766" y="378" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="765" y1="378" x2="1415" y2="378" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="835" y="387" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="1110" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="766" y="416" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="765" y1="416" x2="1415" y2="416" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">UQ</text>
+<text x="835" y="425" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">name</text>
+<text x="1110" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(100)</text>
+<rect x="766" y="454" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="765" y1="454" x2="1415" y2="454" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">UQ</text>
+<text x="835" y="463" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">slug</text>
+<text x="1110" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(120)</text>
+<rect x="766" y="492" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="492" x2="1415" y2="492" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="501" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">description</text>
+<text x="1110" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<line x1="765" y1="530" x2="1415" y2="530" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="539" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">image_path</text>
+<text x="1110" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="1357" y="541" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="766" y="568" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="568" x2="1415" y2="568" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="577" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">office_location</text>
+<text x="1110" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(150)</text>
+<text x="1357" y="579" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="765" y1="606" x2="1415" y2="606" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="615" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">contact_email</text>
+<text x="1110" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(254)</text>
+<text x="1357" y="617" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="766" y="644" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="644" x2="1415" y2="644" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="653" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_active</text>
+<text x="1110" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<rect x="766" y="682" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="765" y1="682" x2="1415" y2="682" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="835" y="691" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="1110" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="766" y="720" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="765" y1="720" x2="1415" y2="720" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="835" y="729" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="1110" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="1357" y="731" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="765" y1="758" x2="1415" y2="758" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="767" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="1110" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="766" y="796" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="796" x2="1415" y2="796" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="805" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="1110" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="765" y="878" width="650" height="658" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="765" y="878" width="650" height="54" rx="0" fill="#174c83" stroke="none" stroke-width="2"/>
+<text x="785" y="891" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">faculty</text>
+<rect x="766" y="932" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="779" y="940" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="835" y="940" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="1110" y="940" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="766" y="966" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="765" y1="966" x2="1415" y2="966" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="976" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="835" y="975" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="1110" y="976" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="766" y="1004" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="765" y1="1004" x2="1415" y2="1004" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="835" y="1013" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">department_id</text>
+<text x="1110" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ departments</text>
+<line x1="765" y1="1042" x2="1415" y2="1042" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1051" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">full_name</text>
+<text x="1110" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(100)</text>
+<rect x="766" y="1080" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="1080" x2="1415" y2="1080" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1089" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">designation</text>
+<text x="1110" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(100)</text>
+<line x1="765" y1="1118" x2="1415" y2="1118" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1127" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">qualifications</text>
+<text x="1110" y="1128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<rect x="766" y="1156" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="1156" x2="1415" y2="1156" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1165" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">specialization</text>
+<text x="1110" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="1357" y="1167" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="765" y1="1194" x2="1415" y2="1194" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1204" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1203" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">bio</text>
+<text x="1110" y="1204" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<text x="1357" y="1205" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="766" y="1232" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="1232" x2="1415" y2="1232" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1242" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1241" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">email</text>
+<text x="1110" y="1242" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(254)</text>
+<text x="1357" y="1243" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="765" y1="1270" x2="1415" y2="1270" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1279" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">photo_path</text>
+<text x="1110" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="1357" y="1281" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="766" y="1308" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="1308" x2="1415" y2="1308" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1317" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">display_order</text>
+<text x="1110" y="1318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">SMALLINT UNSIGNED</text>
+<line x1="765" y1="1346" x2="1415" y2="1346" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1356" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_active</text>
+<text x="1110" y="1356" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<rect x="766" y="1384" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="765" y1="1384" x2="1415" y2="1384" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="835" y="1393" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="1110" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="766" y="1422" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="765" y1="1422" x2="1415" y2="1422" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="835" y="1431" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="1110" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="1357" y="1433" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="766" y="1460" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="765" y1="1460" x2="1415" y2="1460" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1470" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1469" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="1110" y="1470" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<line x1="765" y1="1498" x2="1415" y2="1498" stroke="#d8e2ed" stroke-width="1"/>
+<text x="779" y="1508" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="835" y="1507" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="1110" y="1508" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="1465" y="290" width="650" height="962" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="1465" y="290" width="650" height="54" rx="0" fill="#174c83" stroke="none" stroke-width="2"/>
+<text x="1485" y="303" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">courses</text>
+<rect x="1466" y="344" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="1479" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="1535" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="1810" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="1466" y="378" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="378" x2="2115" y2="378" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="1535" y="387" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="1810" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="1466" y="416" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="416" x2="2115" y2="416" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="1535" y="425" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">department_id</text>
+<text x="1810" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ departments</text>
+<line x1="1465" y1="454" x2="2115" y2="454" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="463" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">name</text>
+<text x="1810" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(150)</text>
+<rect x="1466" y="492" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="492" x2="2115" y2="492" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">UQ</text>
+<text x="1535" y="501" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">slug</text>
+<text x="1810" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(180)</text>
+<line x1="1465" y1="530" x2="2115" y2="530" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="539" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">level</text>
+<text x="1810" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<rect x="1466" y="568" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="568" x2="2115" y2="568" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="577" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">short_description</text>
+<text x="1810" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(300)</text>
+<line x1="1465" y1="606" x2="2115" y2="606" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="615" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">description</text>
+<text x="1810" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<rect x="1466" y="644" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="644" x2="2115" y2="644" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="653" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">duration_months</text>
+<text x="1810" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">SMALLINT UNSIGNED</text>
+<line x1="1465" y1="682" x2="2115" y2="682" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="691" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">qualification</text>
+<text x="1810" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(100)</text>
+<rect x="1466" y="720" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="720" x2="2115" y2="720" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="729" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">eligibility</text>
+<text x="1810" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<line x1="1465" y1="758" x2="2115" y2="758" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="767" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">study_areas</text>
+<text x="1810" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<rect x="1466" y="796" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="796" x2="2115" y2="796" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="805" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">career_paths</text>
+<text x="1810" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<line x1="1465" y1="834" x2="2115" y2="834" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="844" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="843" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">tuition_fee</text>
+<text x="1810" y="844" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">DECIMAL(10,2)</text>
+<text x="2057" y="845" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="1466" y="872" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="872" x2="2115" y2="872" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="882" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="881" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">fee_basis</text>
+<text x="1810" y="882" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<text x="2057" y="883" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="1465" y1="910" x2="2115" y2="910" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="920" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="919" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">currency_code</text>
+<text x="1810" y="920" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">CHAR(3)</text>
+<text x="2057" y="921" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="1466" y="948" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="948" x2="2115" y2="948" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="958" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="957" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">seat_capacity</text>
+<text x="1810" y="958" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">SMALLINT UNSIGNED</text>
+<text x="2057" y="959" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="1465" y1="986" x2="2115" y2="986" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="996" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="995" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">image_path</text>
+<text x="1810" y="996" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="2057" y="997" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="1466" y="1024" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1024" x2="2115" y2="1024" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1034" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1033" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_featured</text>
+<text x="1810" y="1034" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<line x1="1465" y1="1062" x2="2115" y2="1062" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1072" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1071" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_active</text>
+<text x="1810" y="1072" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<rect x="1466" y="1100" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1100" x2="2115" y2="1100" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1110" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="1535" y="1109" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="1810" y="1110" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="1466" y="1138" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1138" x2="2115" y2="1138" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1148" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="1535" y="1147" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="1810" y="1148" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="2057" y="1149" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="1466" y="1176" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1176" x2="2115" y2="1176" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1186" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1185" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="1810" y="1186" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<line x1="1465" y1="1214" x2="2115" y2="1214" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1224" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1223" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="1810" y="1224" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="1465" y="1296" width="650" height="354" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="1465" y="1296" width="650" height="54" rx="0" fill="#0b6e73" stroke="none" stroke-width="2"/>
+<text x="1485" y="1309" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">enquiry_notes</text>
+<rect x="1466" y="1350" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="1479" y="1358" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="1535" y="1358" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="1810" y="1358" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="1466" y="1384" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1384" x2="2115" y2="1384" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="1535" y="1393" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="1810" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="1466" y="1422" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1422" x2="2115" y2="1422" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="1535" y="1431" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">enquiry_id</text>
+<text x="1810" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ admission_enquiries</text>
+<rect x="1466" y="1460" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1460" x2="2115" y2="1460" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1470" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="1535" y="1469" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="1810" y="1470" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="1466" y="1498" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1498" x2="2115" y2="1498" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1508" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1507" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">note</text>
+<text x="1810" y="1508" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<text x="2057" y="1509" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="1465" y1="1536" x2="2115" y2="1536" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1545" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">old_status</text>
+<text x="1810" y="1546" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<text x="2057" y="1547" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="1466" y="1574" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1574" x2="2115" y2="1574" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1584" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1583" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">new_status</text>
+<text x="1810" y="1584" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<text x="2057" y="1585" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="1465" y1="1612" x2="2115" y2="1612" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1621" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="1810" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="2165" y="290" width="650" height="620" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="2165" y="290" width="650" height="54" rx="0" fill="#0b6e73" stroke="none" stroke-width="2"/>
+<text x="2185" y="303" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">admission_enquiries</text>
+<rect x="2166" y="344" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="2179" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="2235" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="2510" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="2166" y="378" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="378" x2="2815" y2="378" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="2235" y="387" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="2510" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="2166" y="416" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="416" x2="2815" y2="416" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">UQ</text>
+<text x="2235" y="425" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">reference_no</text>
+<text x="2510" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(20)</text>
+<rect x="2166" y="454" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="454" x2="2815" y2="454" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2235" y="463" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">user_id</text>
+<text x="2510" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="2757" y="465" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="2166" y="492" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="492" x2="2815" y2="492" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="501" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">full_name</text>
+<text x="2510" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(100)</text>
+<line x1="2165" y1="530" x2="2815" y2="530" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="539" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">phone</text>
+<text x="2510" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(30)</text>
+<rect x="2166" y="568" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="568" x2="2815" y2="568" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="577" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">email</text>
+<text x="2510" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(254)</text>
+<rect x="2166" y="606" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="606" x2="2815" y2="606" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2235" y="615" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">preferred_department_id</text>
+<text x="2510" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ departments</text>
+<rect x="2166" y="644" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="644" x2="2815" y2="644" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2235" y="653" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">course_id</text>
+<text x="2510" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ courses*</text>
+<line x1="2165" y1="682" x2="2815" y2="682" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="691" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">previous_education</text>
+<text x="2510" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<rect x="2166" y="720" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="720" x2="2815" y2="720" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="729" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">message</text>
+<text x="2510" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<text x="2757" y="731" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="2165" y1="758" x2="2815" y2="758" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="767" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">status</text>
+<text x="2510" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<rect x="2166" y="796" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="796" x2="2815" y2="796" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2235" y="805" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">handled_by</text>
+<text x="2510" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="2757" y="807" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="2165" y1="834" x2="2815" y2="834" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="844" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="843" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="2510" y="844" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="2166" y="872" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="872" x2="2815" y2="872" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="882" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="881" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="2510" y="882" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="2165" y="954" width="650" height="544" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="2165" y="954" width="650" height="54" rx="0" fill="#3d5a80" stroke="none" stroke-width="2"/>
+<text x="2185" y="967" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">news</text>
+<rect x="2166" y="1008" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="2179" y="1016" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="2235" y="1016" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="2510" y="1016" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="2166" y="1042" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1042" x2="2815" y2="1042" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="2235" y="1051" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="2510" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="2166" y="1080" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1080" x2="2815" y2="1080" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="1089" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">title</text>
+<text x="2510" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(200)</text>
+<rect x="2166" y="1118" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1118" x2="2815" y2="1118" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">UQ</text>
+<text x="2235" y="1127" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">slug</text>
+<text x="2510" y="1128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(220)</text>
+<rect x="2166" y="1156" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1156" x2="2815" y2="1156" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="1165" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">excerpt</text>
+<text x="2510" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(500)</text>
+<line x1="2165" y1="1194" x2="2815" y2="1194" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1204" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="1203" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">body</text>
+<text x="2510" y="1204" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">LONGTEXT</text>
+<rect x="2166" y="1232" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1232" x2="2815" y2="1232" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1242" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="1241" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">image_path</text>
+<text x="2510" y="1242" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="2757" y="1243" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="2165" y1="1270" x2="2815" y2="1270" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="1279" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">status</text>
+<text x="2510" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<rect x="2166" y="1308" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1308" x2="2815" y2="1308" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="1317" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">published_at</text>
+<text x="2510" y="1318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">DATETIME</text>
+<text x="2757" y="1319" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="2166" y="1346" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1346" x2="2815" y2="1346" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1356" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2235" y="1355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="2510" y="1356" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="2166" y="1384" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1384" x2="2815" y2="1384" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2235" y="1393" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="2510" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="2757" y="1395" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="2165" y1="1422" x2="2815" y2="1422" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="1431" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="2510" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="2166" y="1460" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2165" y1="1460" x2="2815" y2="1460" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2179" y="1470" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2235" y="1469" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="2510" y="1470" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="2865" y="290" width="650" height="582" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="2865" y="290" width="650" height="54" rx="0" fill="#3d5a80" stroke="none" stroke-width="2"/>
+<text x="2885" y="303" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">events</text>
+<rect x="2866" y="344" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="2879" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="2935" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="3210" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="2866" y="378" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="378" x2="3515" y2="378" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="2935" y="387" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="3210" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="2866" y="416" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="416" x2="3515" y2="416" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="425" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">title</text>
+<text x="3210" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(200)</text>
+<rect x="2866" y="454" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="454" x2="3515" y2="454" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">UQ</text>
+<text x="2935" y="463" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">slug</text>
+<text x="3210" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(220)</text>
+<rect x="2866" y="492" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="492" x2="3515" y2="492" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="501" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">description</text>
+<text x="3210" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<line x1="2865" y1="530" x2="3515" y2="530" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="539" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">venue</text>
+<text x="3210" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<rect x="2866" y="568" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="568" x2="3515" y2="568" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="577" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">starts_at</text>
+<text x="3210" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">DATETIME</text>
+<line x1="2865" y1="606" x2="3515" y2="606" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="615" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">ends_at</text>
+<text x="3210" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">DATETIME</text>
+<rect x="2866" y="644" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="644" x2="3515" y2="644" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="653" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">image_path</text>
+<text x="3210" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="3457" y="655" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="2865" y1="682" x2="3515" y2="682" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="691" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">status</text>
+<text x="3210" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<rect x="2866" y="720" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="720" x2="3515" y2="720" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2935" y="729" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="3210" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="2866" y="758" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="758" x2="3515" y2="758" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2935" y="767" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="3210" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="3457" y="769" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="2866" y="796" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="796" x2="3515" y2="796" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="805" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="3210" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<line x1="2865" y1="834" x2="3515" y2="834" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="844" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="843" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="3210" y="844" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="2865" y="916" width="650" height="544" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="2865" y="916" width="650" height="54" rx="0" fill="#3d5a80" stroke="none" stroke-width="2"/>
+<text x="2885" y="929" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">gallery_images</text>
+<rect x="2866" y="970" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="2879" y="978" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="2935" y="978" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="3210" y="978" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="2866" y="1004" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="1004" x2="3515" y2="1004" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="2935" y="1013" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="3210" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="2866" y="1042" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="1042" x2="3515" y2="1042" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1051" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">title</text>
+<text x="3210" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(150)</text>
+<line x1="2865" y1="1080" x2="3515" y2="1080" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1089" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">image_path</text>
+<text x="3210" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<rect x="2866" y="1118" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="1118" x2="3515" y2="1118" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1127" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">alt_text</text>
+<text x="3210" y="1128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<line x1="2865" y1="1156" x2="3515" y2="1156" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1165" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">caption</text>
+<text x="3210" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<text x="3457" y="1167" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="2866" y="1194" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="1194" x2="3515" y2="1194" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1204" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1203" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">category</text>
+<text x="3210" y="1204" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">ENUM</text>
+<line x1="2865" y1="1232" x2="3515" y2="1232" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1242" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1241" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">display_order</text>
+<text x="3210" y="1242" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">SMALLINT UNSIGNED</text>
+<rect x="2866" y="1270" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="1270" x2="3515" y2="1270" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1279" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_active</text>
+<text x="3210" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<rect x="2866" y="1308" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="1308" x2="3515" y2="1308" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2935" y="1317" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="3210" y="1318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="2866" y="1346" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="1346" x2="3515" y2="1346" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1356" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="2935" y="1355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="3210" y="1356" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="3457" y="1357" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="2865" y1="1384" x2="3515" y2="1384" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1393" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="3210" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="2866" y="1422" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="2865" y1="1422" x2="3515" y2="1422" stroke="#d8e2ed" stroke-width="1"/>
+<text x="2879" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="2935" y="1431" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="3210" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="3565" y="290" width="650" height="582" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="3565" y="290" width="650" height="54" rx="0" fill="#3d5a80" stroke="none" stroke-width="2"/>
+<text x="3585" y="303" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">testimonials</text>
+<rect x="3566" y="344" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="3579" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="3635" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="3910" y="352" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="3566" y="378" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="378" x2="4215" y2="378" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="3635" y="387" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="3910" y="388" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="3566" y="416" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="416" x2="4215" y2="416" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="3635" y="425" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">course_id</text>
+<text x="3910" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ courses</text>
+<text x="4157" y="427" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="3565" y1="454" x2="4215" y2="454" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="463" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">student_name</text>
+<text x="3910" y="464" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(100)</text>
+<rect x="3566" y="492" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="492" x2="4215" y2="492" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="501" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">graduation_year</text>
+<text x="3910" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">SMALLINT UNSIGNED</text>
+<text x="4157" y="503" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="3565" y1="530" x2="4215" y2="530" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="539" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">quote</text>
+<text x="3910" y="540" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<rect x="3566" y="568" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="568" x2="4215" y2="568" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="577" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">photo_path</text>
+<text x="3910" y="578" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="4157" y="579" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="3565" y1="606" x2="4215" y2="606" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="615" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">display_order</text>
+<text x="3910" y="616" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">SMALLINT UNSIGNED</text>
+<rect x="3566" y="644" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="644" x2="4215" y2="644" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="653" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_featured</text>
+<text x="3910" y="654" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<line x1="3565" y1="682" x2="4215" y2="682" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="691" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_active</text>
+<text x="3910" y="692" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<rect x="3566" y="720" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="720" x2="4215" y2="720" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="3635" y="729" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="3910" y="730" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="3566" y="758" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="758" x2="4215" y2="758" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="3635" y="767" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="3910" y="768" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="4157" y="769" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="3566" y="796" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="796" x2="4215" y2="796" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="805" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="3910" y="806" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<line x1="3565" y1="834" x2="4215" y2="834" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="844" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="843" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="3910" y="844" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="3565" y="916" width="650" height="582" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="3565" y="916" width="650" height="54" rx="0" fill="#3d5a80" stroke="none" stroke-width="2"/>
+<text x="3585" y="929" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">achievements</text>
+<rect x="3566" y="970" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="3579" y="978" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="3635" y="978" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="3910" y="978" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="3566" y="1004" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="1004" x2="4215" y2="1004" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="3635" y="1013" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">id</text>
+<text x="3910" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">INT UNSIGNED</text>
+<rect x="3566" y="1042" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="1042" x2="4215" y2="1042" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="3635" y="1051" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">department_id</text>
+<text x="3910" y="1052" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ departments</text>
+<text x="4157" y="1053" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<line x1="3565" y1="1080" x2="4215" y2="1080" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1089" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">student_name</text>
+<text x="3910" y="1090" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(100)</text>
+<rect x="3566" y="1118" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="1118" x2="4215" y2="1118" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1127" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">title</text>
+<text x="3910" y="1128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(200)</text>
+<line x1="3565" y1="1156" x2="4215" y2="1156" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1165" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">description</text>
+<text x="3910" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TEXT</text>
+<rect x="3566" y="1194" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="1194" x2="4215" y2="1194" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1204" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1203" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">achievement_date</text>
+<text x="3910" y="1204" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">DATE</text>
+<line x1="3565" y1="1232" x2="4215" y2="1232" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1242" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1241" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">image_path</text>
+<text x="3910" y="1242" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">VARCHAR(255)</text>
+<text x="4157" y="1243" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="3566" y="1270" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="1270" x2="4215" y2="1270" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1279" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_featured</text>
+<text x="3910" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<line x1="3565" y1="1308" x2="4215" y2="1308" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1317" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">is_active</text>
+<text x="3910" y="1318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">BOOLEAN</text>
+<rect x="3566" y="1346" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="1346" x2="4215" y2="1346" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1356" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="3635" y="1355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by</text>
+<text x="3910" y="1356" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="3566" y="1384" width="648" height="38" rx="0" fill="#eef9f8" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="1384" x2="4215" y2="1384" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">FK</text>
+<text x="3635" y="1393" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_by</text>
+<text x="3910" y="1394" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<text x="4157" y="1395" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">NULL</text>
+<rect x="3566" y="1422" width="648" height="38" rx="0" fill="#fafbfd" stroke="none" stroke-width="2"/>
+<line x1="3565" y1="1422" x2="4215" y2="1422" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1431" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
+<text x="3910" y="1432" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<line x1="3565" y1="1460" x2="4215" y2="1460" stroke="#d8e2ed" stroke-width="1"/>
+<text x="3579" y="1470" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="3635" y="1469" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">updated_at</text>
+<text x="3910" y="1470" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="65" y="2106" width="4150" height="190" rx="12" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<text x="90" y="2128" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">ROLES</text>
+<text x="235" y="2126" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">users.role is admin (college staff) or user (student who signed up). Public sign-up always creates role user.</text>
+<text x="90" y="2168" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">AUDIT</text>
+<text x="235" y="2166" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_by / updated_by on content tables, handled_by and enquiry_notes.created_by point to users.id; the application must check that the user is an admin.</text>
+<text x="90" y="2208" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">INTEGRITY</text>
+<text x="235" y="2206" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">* admission_enquiries (course_id, preferred_department_id) references courses (id, department_id): the course must belong to the chosen department. Guests may enquire with user_id NULL.</text>
+<text x="90" y="2248" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">RULES</text>
+<text x="235" y="2246" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">Referenced records are deactivated (is_active = 0), not deleted. updated_at refreshes automatically. Full constraints: database/schema.sql</text>
+</svg>

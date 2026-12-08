@@ -1,0 +1,289 @@
+// college_website — paste into https://dbdiagram.io
+// Generated from the live MySQL database (2026-12-08)
+
+Project college_website {
+  database_type: 'MySQL'
+}
+
+// ---------- Enums ----------
+Enum user_role {
+  admin
+  user
+}
+Enum enquiry_status {
+  new
+  contacted
+  closed
+}
+Enum course_level {
+  diploma
+  undergraduate
+  postgraduate
+}
+Enum fee_basis {
+  semester
+  year
+  total
+}
+Enum event_status {
+  draft
+  published
+  cancelled
+}
+Enum news_status {
+  draft
+  published
+}
+Enum gallery_category {
+  campus
+  classrooms
+  laboratories
+  library
+  activities
+}
+
+// ---------- Core ----------
+Table users {
+  id int [pk, increment]
+  full_name varchar(100) [not null]
+  email varchar(254) [not null, unique]
+  phone varchar(30)
+  password_hash varchar(255) [not null]
+  role user_role [not null, default: 'user']
+  is_active boolean [not null, default: true]
+  last_login_at datetime
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+Table password_resets {
+  id int [pk, increment]
+  user_id int [not null, ref: > users.id]
+  token_hash char(64) [not null, unique]
+  expires_at datetime [not null]
+  used_at datetime
+  created_at timestamp [not null, default: `current_timestamp()`]
+}
+
+Table site_settings {
+  setting_key varchar(60) [pk]
+  setting_value text [not null]
+  label varchar(150) [not null]
+  updated_by int [ref: > users.id]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+// ---------- Academics ----------
+Table departments {
+  id int [pk, increment]
+  name varchar(100) [not null, unique]
+  slug varchar(120) [not null, unique]
+  description text [not null]
+  image_path varchar(255)
+  office_location varchar(150)
+  contact_email varchar(254)
+  is_active boolean [not null, default: true]
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+Table courses {
+  id int [pk, increment]
+  department_id int [not null, ref: > departments.id]
+  name varchar(150) [not null]
+  slug varchar(180) [not null, unique]
+  level course_level [not null]
+  short_description varchar(300) [not null]
+  description text [not null]
+  duration_months smallint [not null]
+  qualification varchar(100) [not null]
+  eligibility text [not null]
+  study_areas text [not null]
+  career_paths text [not null]
+  tuition_fee decimal(10,2)
+  fee_basis fee_basis
+  currency_code char(3)
+  seat_capacity smallint
+  image_path varchar(255)
+  is_featured boolean [not null, default: false]
+  is_active boolean [not null, default: true]
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+
+  indexes {
+    (department_id, name) [unique]
+    (id, department_id) [unique]
+  }
+}
+
+Table faculty {
+  id int [pk, increment]
+  department_id int [not null, ref: > departments.id]
+  full_name varchar(100) [not null]
+  designation varchar(100) [not null]
+  qualifications text [not null]
+  specialization varchar(255)
+  bio text
+  email varchar(254)
+  photo_path varchar(255)
+  display_order smallint [not null, default: 0]
+  is_active boolean [not null, default: true]
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+// ---------- Admissions ----------
+Table admission_enquiries {
+  id int [pk, increment]
+  reference_no varchar(20) [not null, unique]
+  user_id int [ref: > users.id, note: 'ON DELETE SET NULL']
+  full_name varchar(100) [not null]
+  phone varchar(30) [not null]
+  email varchar(254) [not null]
+  preferred_department_id int [not null, ref: > departments.id]
+  course_id int [not null]
+  previous_education text [not null]
+  message text
+  status enquiry_status [not null, default: 'new']
+  handled_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+// Composite FK: the chosen course must belong to the chosen department
+Ref: admission_enquiries.(course_id, preferred_department_id) > courses.(id, department_id)
+
+Table enquiry_notes {
+  id int [pk, increment]
+  enquiry_id int [not null, ref: > admission_enquiries.id, note: 'ON DELETE CASCADE']
+  created_by int [not null, ref: > users.id]
+  note text
+  old_status enquiry_status
+  new_status enquiry_status
+  created_at timestamp [not null, default: `current_timestamp()`]
+}
+
+// ---------- Website content ----------
+Table news {
+  id int [pk, increment]
+  title varchar(200) [not null]
+  slug varchar(220) [not null, unique]
+  excerpt varchar(500) [not null]
+  body longtext [not null]
+  image_path varchar(255)
+  status news_status [not null, default: 'draft']
+  published_at datetime
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+Table events {
+  id int [pk, increment]
+  title varchar(200) [not null]
+  slug varchar(220) [not null, unique]
+  description text [not null]
+  venue varchar(255) [not null]
+  starts_at datetime [not null]
+  ends_at datetime [not null]
+  image_path varchar(255)
+  status event_status [not null, default: 'draft']
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+Table achievements {
+  id int [pk, increment]
+  department_id int [ref: > departments.id]
+  student_name varchar(100) [not null]
+  title varchar(200) [not null]
+  description text [not null]
+  achievement_date date [not null]
+  image_path varchar(255)
+  is_featured boolean [not null, default: false]
+  is_active boolean [not null, default: true]
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+Table testimonials {
+  id int [pk, increment]
+  course_id int [ref: > courses.id]
+  student_name varchar(100) [not null]
+  graduation_year smallint
+  quote text [not null]
+  photo_path varchar(255)
+  display_order smallint [not null, default: 0]
+  is_featured boolean [not null, default: false]
+  is_active boolean [not null, default: true]
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+Table gallery_images {
+  id int [pk, increment]
+  title varchar(150) [not null]
+  image_path varchar(255) [not null]
+  alt_text varchar(255) [not null]
+  caption text
+  category gallery_category [not null]
+  display_order smallint [not null, default: 0]
+  is_active boolean [not null, default: true]
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+Table hero_slides {
+  id int [pk, increment]
+  heading varchar(120) [not null]
+  subheading varchar(255)
+  image_path varchar(255) [not null]
+  alt_text varchar(255) [not null]
+  cta_label varchar(40)
+  cta_url varchar(255)
+  display_order smallint [not null, default: 0]
+  is_active boolean [not null, default: true]
+  created_by int [not null, ref: > users.id]
+  updated_by int [ref: > users.id]
+  created_at timestamp [not null, default: `current_timestamp()`]
+  updated_at timestamp [not null, default: `current_timestamp()`]
+}
+
+// ---------- Layout groups ----------
+TableGroup core {
+  users
+  password_resets
+  site_settings
+}
+TableGroup academics {
+  departments
+  courses
+  faculty
+}
+TableGroup admissions {
+  admission_enquiries
+  enquiry_notes
+}
+TableGroup content {
+  news
+  events
+  achievements
+  testimonials
+  gallery_images
+  hero_slides
+}

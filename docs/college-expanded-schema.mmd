@@ -1,0 +1,231 @@
+erDiagram
+    %% College website database: 14 tables, MariaDB 10.4+ through XAMPP.
+    %% Source of truth for the diagrams. database/schema.sql must list the same
+    %% tables and columns; run scripts/check-schema-sync.py after changing either.
+    %% All ID and foreign-key INT columns are UNSIGNED and IDs are AUTO_INCREMENT.
+    %% Fields are NOT NULL unless the comment says nullable.
+    %% Enquiry (course_id, preferred_department_id) must match courses (id, department_id).
+    %% created_by / updated_by on content tables reference users.id; those audit
+    %% relationships are omitted below for readability.
+
+    users ||..o{ password_resets : requests
+    users |o..o{ admission_enquiries : submits
+    users |o..o{ admission_enquiries : handles
+    users ||..o{ enquiry_notes : writes
+    departments ||..o{ courses : offers
+    departments ||..o{ faculty : employs
+    departments ||..o{ admission_enquiries : receives
+    departments |o..o{ achievements : recognizes
+    courses ||..o{ admission_enquiries : interests
+    courses |o..o{ testimonials : features
+    admission_enquiries ||..o{ enquiry_notes : logs
+
+    users {
+        INT id PK
+        VARCHAR(100) full_name
+        VARCHAR(254) email UK
+        VARCHAR(30) phone "nullable"
+        VARCHAR(255) password_hash
+        ENUM role "admin, user; default user"
+        BOOLEAN is_active "default 1"
+        DATETIME last_login_at "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    password_resets {
+        INT id PK
+        INT user_id FK
+        CHAR(64) token_hash UK
+        DATETIME expires_at
+        DATETIME used_at "nullable"
+        TIMESTAMP created_at
+    }
+
+    departments {
+        INT id PK
+        VARCHAR(100) name UK
+        VARCHAR(120) slug UK
+        TEXT description
+        VARCHAR(255) image_path "nullable"
+        VARCHAR(150) office_location "nullable"
+        VARCHAR(254) contact_email "nullable"
+        BOOLEAN is_active "default 1"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    courses {
+        INT id PK
+        INT department_id FK "UNIQUE pair with id"
+        VARCHAR(150) name
+        VARCHAR(180) slug UK
+        ENUM level "diploma, undergraduate, postgraduate"
+        VARCHAR(300) short_description
+        TEXT description
+        SMALLINT duration_months "1 to 120"
+        VARCHAR(100) qualification
+        TEXT eligibility
+        TEXT study_areas
+        TEXT career_paths
+        DECIMAL tuition_fee "nullable DECIMAL(10,2)"
+        ENUM fee_basis "nullable: semester, year, total"
+        CHAR(3) currency_code "nullable ISO currency code"
+        SMALLINT seat_capacity "nullable advertised intake"
+        VARCHAR(255) image_path "nullable"
+        BOOLEAN is_featured "default 0"
+        BOOLEAN is_active "default 1"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    faculty {
+        INT id PK
+        INT department_id FK
+        VARCHAR(100) full_name
+        VARCHAR(100) designation
+        TEXT qualifications
+        VARCHAR(255) specialization "nullable"
+        TEXT bio "nullable"
+        VARCHAR(254) email "nullable"
+        VARCHAR(255) photo_path "nullable"
+        SMALLINT display_order "default 0"
+        BOOLEAN is_active "default 1"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    admission_enquiries {
+        INT id PK
+        VARCHAR(20) reference_no UK
+        INT user_id FK "nullable: guest enquiry"
+        VARCHAR(100) full_name
+        VARCHAR(30) phone
+        VARCHAR(254) email
+        INT preferred_department_id FK
+        INT course_id FK
+        TEXT previous_education
+        TEXT message "nullable max 2000 characters"
+        ENUM status "new, contacted, closed; default new"
+        INT handled_by FK "nullable admin"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    enquiry_notes {
+        INT id PK
+        INT enquiry_id FK
+        INT created_by FK "admin"
+        TEXT note "nullable private note"
+        ENUM old_status "nullable"
+        ENUM new_status "nullable"
+        TIMESTAMP created_at
+    }
+
+    news {
+        INT id PK
+        VARCHAR(200) title
+        VARCHAR(220) slug UK
+        VARCHAR(500) excerpt
+        LONGTEXT body
+        VARCHAR(255) image_path "nullable"
+        ENUM status "draft, published; default draft"
+        DATETIME published_at "nullable"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    events {
+        INT id PK
+        VARCHAR(200) title
+        VARCHAR(220) slug UK
+        TEXT description
+        VARCHAR(255) venue
+        DATETIME starts_at
+        DATETIME ends_at "not before starts_at"
+        VARCHAR(255) image_path "nullable"
+        ENUM status "draft, published, cancelled; default draft"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    gallery_images {
+        INT id PK
+        VARCHAR(150) title
+        VARCHAR(255) image_path
+        VARCHAR(255) alt_text
+        TEXT caption "nullable"
+        ENUM category "campus, classrooms, laboratories, library, activities"
+        SMALLINT display_order "default 0"
+        BOOLEAN is_active "default 1"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    testimonials {
+        INT id PK
+        INT course_id FK "nullable"
+        VARCHAR(100) student_name
+        SMALLINT graduation_year "nullable"
+        TEXT quote
+        VARCHAR(255) photo_path "nullable"
+        SMALLINT display_order "default 0"
+        BOOLEAN is_featured "default 0"
+        BOOLEAN is_active "default 1"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    achievements {
+        INT id PK
+        INT department_id FK "nullable"
+        VARCHAR(100) student_name
+        VARCHAR(200) title
+        TEXT description
+        DATE achievement_date
+        VARCHAR(255) image_path "nullable"
+        BOOLEAN is_featured "default 0"
+        BOOLEAN is_active "default 1"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    hero_slides {
+        INT id PK
+        VARCHAR(120) heading
+        VARCHAR(255) subheading "nullable"
+        VARCHAR(255) image_path
+        VARCHAR(255) alt_text
+        VARCHAR(40) cta_label "nullable"
+        VARCHAR(255) cta_url "nullable"
+        SMALLINT display_order "default 0"
+        BOOLEAN is_active "default 1"
+        INT created_by FK
+        INT updated_by FK "nullable"
+        TIMESTAMP created_at
+        TIMESTAMP updated_at
+    }
+
+    site_settings {
+        VARCHAR(60) setting_key PK
+        TEXT setting_value
+        VARCHAR(150) label
+        INT updated_by FK "nullable"
+        TIMESTAMP updated_at
+    }

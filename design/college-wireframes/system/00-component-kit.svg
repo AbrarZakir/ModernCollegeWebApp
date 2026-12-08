@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120">
+<title>Wireframe component kit</title>
+<desc>College website low-fidelity wireframe. Editable vector shapes and text.</desc>
+<rect width="1440" height="1120" fill="white"/>
+<g id="layer-0" data-name="COLLEGE / WIREFRAME SYSTEM">
+<text x="80" y="64.72" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#202020">COLLEGE / WIREFRAME SYSTEM</text>
+</g>
+<g id="layer-1" data-name="Structure first. Content in context.">
+<text x="80" y="130.96" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#202020">Structure first. Content in context.</text>
+</g>
+<g id="layer-2" data-name="Desktop 1440 px  ·  Content 1200 px  ·  Mobile 390 px  ·  Spacing 8 / 16 / 24 / 32 / 48">
+<text x="80" y="175.64" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#666666">Desktop 1440 px  ·  Content 1200 px  ·  Mobile 390 px  ·  Spacing 8 / 16 / 24 / 32 / 48</text>
+</g>
+<g id="layer-3" data-name="Divider">
+<rect x="80" y="212" width="1280" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-4" data-name="Type hierarchy">
+<text x="80" y="283.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#202020">Type hierarchy</text>
+</g>
+<g id="layer-5" data-name="Page heading / 36">
+<text x="80" y="353.12" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#202020">Page heading / 36</text>
+</g>
+<g id="layer-6" data-name="Section heading / 28">
+<text x="80" y="409.76" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#202020">Section heading / 28</text>
+</g>
+<g id="layer-7" data-name="Body text / 16">
+<text x="80" y="454.72" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#202020">Body text / 16</text>
+</g>
+<g id="layer-8" data-name="Field label / 14">
+<text x="80" y="490.88" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#202020">Field label / 14</text>
+</g>
+<g id="layer-9" data-name="Supporting text / 12">
+<text x="80" y="523.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666">Supporting text / 12</text>
+</g>
+<g id="layer-10" data-name="Actions &amp; status">
+<text x="740" y="283.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#202020">Actions &amp; status</text>
+</g>
+<g id="layer-11" data-name="Button / Primary action">
+<rect x="740" y="320" width="220" height="44" rx="4" fill="#202020" stroke="#202020"/>
+</g>
+<g id="layer-12" data-name="Primary action">
+<text x="799.0" y="346.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Primary action</text>
+</g>
+<g id="layer-13" data-name="Button / Secondary action">
+<rect x="980" y="320" width="240" height="44" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-14" data-name="Secondary action">
+<text x="1039.0" y="346.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">Secondary action</text>
+</g>
+<g id="layer-15" data-name="Status / New">
+<rect x="740" y="400" width="45" height="26" rx="13" fill="#202020"/>
+</g>
+<g id="layer-16" data-name="New">
+<text x="750" y="417.04" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">New</text>
+</g>
+<g id="layer-17" data-name="Status / Contacted">
+<rect x="820" y="400" width="79" height="26" rx="13" fill="#F2F2F2"/>
+</g>
+<g id="layer-18" data-name="Contacted">
+<text x="830" y="417.04" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#202020">Contacted</text>
+</g>
+<g id="layer-19" data-name="Status / Closed">
+<rect x="934" y="400" width="60" height="26" rx="13" fill="#F2F2F2"/>
+</g>
+<g id="layer-20" data-name="Closed">
+<text x="944" y="417.04" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#202020">Closed</text>
+</g>
+<g id="layer-21" data-name="States use text labels as well as fill.">
+<text x="740" y="489.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">States use text labels as well as fill.</text>
+</g>
+<g id="layer-22" data-name="Form fields">
+<text x="80" y="623.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#202020">Form fields</text>
+</g>
+<g id="layer-23" data-name="Email address *">
+<text x="80" y="672.88" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#202020">Email address *</text>
+</g>
+<g id="layer-24" data-name="Field / Email address *">
+<rect x="80" y="686" width="560" height="48" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-25" data-name="you@example.com">
+<text x="94" y="714.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">you@example.com</text>
+</g>
+<g id="layer-26" data-name="Email address *">
+<text x="80" y="800.88" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#202020">Email address *</text>
+</g>
+<g id="layer-27" data-name="Field / Email address *">
+<rect x="80" y="814" width="560" height="48" rx="4" fill="#FFFFFF" stroke="#202020"/>
+</g>
+<g id="layer-28" data-name="invalid-address">
+<text x="94" y="842.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">invalid-address</text>
+</g>
+<g id="layer-29" data-name="Enter a valid email address.">
+<text x="80" y="881.04" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#202020">Enter a valid email address.</text>
+</g>
+<g id="layer-30" data-name="Course *">
+<text x="740" y="672.88" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#202020">Course *</text>
+</g>
+<g id="layer-31" data-name="Field / Course *">
+<rect x="740" y="686" width="560" height="48" rx="4" fill="#F2F2F2" stroke="#C8C8C8"/>
+</g>
+<g id="layer-32" data-name="Select department first">
+<text x="754" y="714.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">Select department first</text>
+</g>
+<g id="layer-33" data-name="Select chevron">
+<line x1="1270" y1="707" x2="1276" y2="713" stroke="#666666"/>
+</g>
+<g id="layer-34" data-name="Select chevron">
+<line x1="1276" y1="713" x2="1282" y2="707" stroke="#666666"/>
+</g>
+<g id="layer-35" data-name="Dependent selection: department → course">
+<text x="740" y="785.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">Dependent selection: department → course</text>
+</g>
+<g id="layer-36" data-name="Confirmation message">
+<rect x="740" y="830" width="560" height="106" rx="6" fill="#F2F2F2"/>
+</g>
+<g id="layer-37" data-name="Changes saved">
+<text x="762" y="869.48" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#202020">Changes saved</text>
+</g>
+<g id="layer-38" data-name="The updated record is ready to review.">
+<text x="762" y="903.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">The updated record is ready to review.</text>
+</g>
+<g id="layer-39" data-name="Grayscale draft · Placeholder college identity · Fictional sample records · No student accounts or event registration">
+<text x="80" y="1050.88" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#666666">Grayscale draft · Placeholder college identity · Fictional sample records · No student accounts or event registration</text>
+</g>
+</svg>

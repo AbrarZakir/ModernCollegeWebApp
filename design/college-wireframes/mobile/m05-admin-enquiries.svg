@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1170" viewBox="0 0 390 1170">
+<title>Mobile / Admin enquiries</title>
+<desc>College website low-fidelity wireframe. Editable vector shapes and text.</desc>
+<rect width="390" height="1170" fill="white"/>
+<g id="layer-0" data-name="COLLEGE / ADMIN">
+<text x="20" y="46.400000000000006" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#202020">COLLEGE / ADMIN</text>
+</g>
+<g id="layer-1" data-name="Menu">
+<text x="306" y="45.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">Menu</text>
+</g>
+<g id="layer-2" data-name="Divider">
+<rect x="0" y="78" width="390" height="1" rx="0" fill="#C8C8C8"/>
+</g>
+<g id="layer-3" data-name="Admission enquiries">
+<text x="20" y="137.76" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#202020">Admission enquiries</text>
+</g>
+<g id="layer-4" data-name="Review and track follow-up.">
+<text x="20" y="175.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">Review and track follow-up.</text>
+</g>
+<g id="layer-5" data-name="Search">
+<text x="20" y="234.88" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#202020">Search</text>
+</g>
+<g id="layer-6" data-name="Field / Search">
+<rect x="20" y="248" width="350" height="48" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-7" data-name="Student name or email">
+<text x="34" y="276.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666">Student name or email</text>
+</g>
+<g id="layer-8" data-name="Button / Filters">
+<rect x="20" y="334" width="350" height="44" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-9" data-name="Filters">
+<text x="173.0" y="360.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">Filters</text>
+</g>
+<g id="layer-10" data-name="[Total] enquiries">
+<text x="20" y="431.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">[Total] enquiries</text>
+</g>
+<g id="layer-11" data-name="Enquiry record">
+<rect x="20" y="464" width="350" height="160" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-12" data-name="Demo Student 1">
+<text x="38" y="503.48" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#202020">Demo Student 1</text>
+</g>
+<g id="layer-13" data-name="Status / New">
+<rect x="260" y="482" width="45" height="26" rx="13" fill="#202020"/>
+</g>
+<g id="layer-14" data-name="New">
+<text x="270" y="499.04" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">New</text>
+</g>
+<g id="layer-15" data-name="Computer Science">
+<text x="38" y="537.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Computer Science</text>
+</g>
+<g id="layer-16" data-name="[Submission date]">
+<text x="38" y="565.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">[Submission date]</text>
+</g>
+<g id="layer-17" data-name="View enquiry →">
+<text x="38" y="601.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">View enquiry →</text>
+</g>
+<g id="layer-18" data-name="Enquiry record">
+<rect x="20" y="648" width="350" height="160" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-19" data-name="Demo Student 2">
+<text x="38" y="687.48" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#202020">Demo Student 2</text>
+</g>
+<g id="layer-20" data-name="Status / Contacted">
+<rect x="246" y="666" width="79" height="26" rx="13" fill="#F2F2F2"/>
+</g>
+<g id="layer-21" data-name="Contacted">
+<text x="256" y="683.04" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#202020">Contacted</text>
+</g>
+<g id="layer-22" data-name="Computer Science">
+<text x="38" y="721.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Computer Science</text>
+</g>
+<g id="layer-23" data-name="[Submission date]">
+<text x="38" y="749.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">[Submission date]</text>
+</g>
+<g id="layer-24" data-name="View enquiry →">
+<text x="38" y="785.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">View enquiry →</text>
+</g>
+<g id="layer-25" data-name="Enquiry record">
+<rect x="20" y="832" width="350" height="160" rx="6" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-26" data-name="Demo Student 3">
+<text x="38" y="871.48" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#202020">Demo Student 3</text>
+</g>
+<g id="layer-27" data-name="Status / Closed">
+<rect x="246" y="850" width="60" height="26" rx="13" fill="#F2F2F2"/>
+</g>
+<g id="layer-28" data-name="Closed">
+<text x="256" y="867.04" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#202020">Closed</text>
+</g>
+<g id="layer-29" data-name="Computer Science">
+<text x="38" y="905.8" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#202020">Computer Science</text>
+</g>
+<g id="layer-30" data-name="[Submission date]">
+<text x="38" y="933.96" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666">[Submission date]</text>
+</g>
+<g id="layer-31" data-name="View enquiry →">
+<text x="38" y="969.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">View enquiry →</text>
+</g>
+<g id="layer-32" data-name="Button / Previous">
+<rect x="20" y="1060" width="130" height="44" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-33" data-name="Previous">
+<text x="54.0" y="1086.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">Previous</text>
+</g>
+<g id="layer-34" data-name="Button / Next">
+<rect x="240" y="1060" width="130" height="44" rx="4" fill="#FFFFFF" stroke="#C8C8C8"/>
+</g>
+<g id="layer-35" data-name="Next">
+<text x="289.0" y="1086.8" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#202020">Next</text>
+</g>
+</svg>
