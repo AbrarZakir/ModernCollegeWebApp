@@ -71,14 +71,16 @@ function new_enquiry_reference(): string
     return sprintf('ENQ-%s-%s', gmdate('Y'), strtoupper(bin2hex(random_bytes(3))));
 }
 
-/** Save a validated enquiry. Returns its reference number. */
-function create_enquiry(array $data, ?int $userId): string
+/** Save a validated enquiry. Returns null if the course is no longer available. */
+function create_enquiry(array $data, ?int $userId): ?string
 {
     $stmt = db()->prepare(
         'INSERT INTO admission_enquiries
             (reference_no, user_id, full_name, phone, email,
              preferred_department_id, course_id, previous_education, message)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)'
+         SELECT ?, ?, ?, ?, ?, d.id, c.id, ?, ?
+           FROM courses c JOIN departments d ON d.id = c.department_id
+          WHERE d.id = ? AND c.id = ? AND d.is_active = 1 AND c.is_active = 1'
     );
     // A random reference can, very rarely, repeat. Try again with a new one.
     for ($attempt = 1; ; $attempt++) {
@@ -86,9 +88,9 @@ function create_enquiry(array $data, ?int $userId): string
         try {
             $stmt->execute([
                 $reference, $userId, $data['full_name'], $data['phone'], $data['email'],
-                $data['department_id'], $data['course_id'], $data['previous_education'], $data['message'],
+                $data['previous_education'], $data['message'], $data['department_id'], $data['course_id'],
             ]);
-            return $reference;
+            return $stmt->rowCount() === 1 ? $reference : null;
         } catch (PDOException $e) {
             $duplicateReference = db_error_code($e) === 1062 && str_contains($e->getMessage(), 'uq_enquiries_reference');
             if (!$duplicateReference || $attempt >= 5) {
@@ -103,7 +105,8 @@ function enquiries_for_user(int $userId): array
 {
     $stmt = db()->prepare(
         'SELECT e.reference_no, e.status, e.created_at, e.updated_at,
-                c.name AS course_name, c.slug AS course_slug, d.name AS department_name
+                c.name AS course_name, c.slug AS course_slug, d.name AS department_name,
+                (c.is_active = 1 AND d.is_active = 1) AS course_visible
            FROM admission_enquiries e
            JOIN courses c     ON c.id = e.course_id
            JOIN departments d ON d.id = e.preferred_department_id

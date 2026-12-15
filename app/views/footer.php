@@ -26,6 +26,10 @@ $telHref = 'tel:' . preg_replace('/[^0-9+]/', '', $phone);
             <h2 id="footer-explore" class="footer-title">Explore</h2>
             <ul class="footer-links">
                 <li><a href="<?= e(url('courses.php')) ?>">Courses</a></li>
+                <li><a href="<?= e(url('departments.php')) ?>">Departments</a></li>
+                <li><a href="<?= e(url('faculty.php')) ?>">Faculty directory</a></li>
+                <li><a href="<?= e(url('news.php')) ?>">News</a></li>
+                <li><a href="<?= e(url('events.php')) ?>">Events</a></li>
                 <li><a href="<?= e(url('enquiry.php')) ?>">Admission enquiry</a></li>
                 <li><a href="<?= e(url('register.php')) ?>">Create an account</a></li>
                 <li><a href="<?= e(url('login.php')) ?>">Sign in</a></li>

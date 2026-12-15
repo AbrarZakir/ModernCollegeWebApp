@@ -73,6 +73,16 @@ function require_admin(): array
     return $user;
 }
 
+/** Student account pages share the same sign-in and role checks. */
+function require_student(): array
+{
+    $user = require_login();
+    if ($user['role'] !== ROLE_USER) {
+        redirect(home_for($user));
+    }
+    return $user;
+}
+
 /** Pages such as Sign in and Register make no sense when already signed in. */
 function redirect_if_signed_in(): void
 {

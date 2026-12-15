@@ -8,7 +8,7 @@
         <mxCell id="title" value="COLLEGE WEBSITE DATABASE SCHEMA" style="text;html=0;align=left;fontSize=40;fontStyle=1;fontColor=#17395D;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="60" y="40" width="4000" height="60" />
         </mxCell>
-        <mxCell id="subtitle" value="college_website | 14 tables | MariaDB / XAMPP | Roles: admin, user | PK: Primary key | FK: Foreign key | UK: Unique | NULL: Optional" style="text;html=0;align=left;fontSize=23;fontColor=#52667F;" vertex="1" parent="1">
+        <mxCell id="subtitle" value="college_website | 15 tables | MariaDB / XAMPP | Roles: admin, user | PK: Primary key | FK: Foreign key | UK: Unique | NULL: Optional" style="text;html=0;align=left;fontSize=23;fontColor=#52667F;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="60" y="110" width="4000" height="45" />
         </mxCell>
         <mxCell id="users" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
@@ -887,6 +887,52 @@
           <mxGeometry as="geometry" x="58" y="0" width="308" height="32" />
         </mxCell>
         <mxCell id="faculty-updated_at-type" value="TIMESTAMP" style="text;html=0;align=left;verticalAlign=middle;fontSize=17;fontColor=#53677F;spacingLeft=5;" vertex="1" parent="faculty-updated_at">
+          <mxGeometry as="geometry" x="366" y="0" width="294" height="32" />
+        </mxCell>
+        <mxCell id="saved_courses" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="920" y="1666" width="660" height="148" />
+        </mxCell>
+        <mxCell id="saved_courses-header" value="saved_courses" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#174C83;strokeColor=#174C83;fontColor=#FFFFFF;fontSize=27;fontStyle=1;align=left;spacingLeft=16;" vertex="1" parent="saved_courses">
+          <mxGeometry as="geometry" x="0" y="0" width="660" height="52" />
+        </mxCell>
+        <mxCell id="saved_courses-user_id" value="" style="rounded=0;fillColor=#F0F6FC;strokeColor=#D6E0EB;" vertex="1" parent="saved_courses">
+          <mxGeometry as="geometry" x="0" y="52" width="660" height="32" />
+        </mxCell>
+        <mxCell id="saved_courses-user_id-key" value="PK" style="text;html=0;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#2474AF;" vertex="1" parent="saved_courses-user_id">
+          <mxGeometry as="geometry" x="0" y="0" width="58" height="32" />
+        </mxCell>
+        <object id="saved_courses-user_id-name" label="user_id" tooltip="FK to users">
+          <mxCell value="user_id" style="text;html=0;align=left;verticalAlign=middle;fontSize=18;fontColor=#172B43;spacingLeft=7;" vertex="1" parent="saved_courses-user_id">
+            <mxGeometry as="geometry" x="58" y="0" width="308" height="32" />
+          </mxCell>
+        </object>
+        <mxCell id="saved_courses-user_id-type" value="INT" style="text;html=0;align=left;verticalAlign=middle;fontSize=17;fontColor=#53677F;spacingLeft=5;" vertex="1" parent="saved_courses-user_id">
+          <mxGeometry as="geometry" x="366" y="0" width="294" height="32" />
+        </mxCell>
+        <mxCell id="saved_courses-course_id" value="" style="rounded=0;fillColor=#F0F6FC;strokeColor=#D6E0EB;" vertex="1" parent="saved_courses">
+          <mxGeometry as="geometry" x="0" y="84" width="660" height="32" />
+        </mxCell>
+        <mxCell id="saved_courses-course_id-key" value="PK" style="text;html=0;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#2474AF;" vertex="1" parent="saved_courses-course_id">
+          <mxGeometry as="geometry" x="0" y="0" width="58" height="32" />
+        </mxCell>
+        <object id="saved_courses-course_id-name" label="course_id" tooltip="FK to courses">
+          <mxCell value="course_id" style="text;html=0;align=left;verticalAlign=middle;fontSize=18;fontColor=#172B43;spacingLeft=7;" vertex="1" parent="saved_courses-course_id">
+            <mxGeometry as="geometry" x="58" y="0" width="308" height="32" />
+          </mxCell>
+        </object>
+        <mxCell id="saved_courses-course_id-type" value="INT" style="text;html=0;align=left;verticalAlign=middle;fontSize=17;fontColor=#53677F;spacingLeft=5;" vertex="1" parent="saved_courses-course_id">
+          <mxGeometry as="geometry" x="366" y="0" width="294" height="32" />
+        </mxCell>
+        <mxCell id="saved_courses-saved_at" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D6E0EB;" vertex="1" parent="saved_courses">
+          <mxGeometry as="geometry" x="0" y="116" width="660" height="32" />
+        </mxCell>
+        <mxCell id="saved_courses-saved_at-key" value="" style="text;html=0;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#2474AF;" vertex="1" parent="saved_courses-saved_at">
+          <mxGeometry as="geometry" x="0" y="0" width="58" height="32" />
+        </mxCell>
+        <mxCell id="saved_courses-saved_at-name" value="saved_at" style="text;html=0;align=left;verticalAlign=middle;fontSize=18;fontColor=#172B43;spacingLeft=7;" vertex="1" parent="saved_courses-saved_at">
+          <mxGeometry as="geometry" x="58" y="0" width="308" height="32" />
+        </mxCell>
+        <mxCell id="saved_courses-saved_at-type" value="TIMESTAMP" style="text;html=0;align=left;verticalAlign=middle;fontSize=17;fontColor=#53677F;spacingLeft=5;" vertex="1" parent="saved_courses-saved_at">
           <mxGeometry as="geometry" x="366" y="0" width="294" height="32" />
         </mxCell>
         <mxCell id="admission_enquiries" value="" style="group;container=1;collapsible=0;" vertex="1" parent="1">
@@ -2337,6 +2383,22 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="course-shortlist" value="shortlisted as" edge="1" parent="1" source="courses-id" target="saved_courses-course_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#557D9F;strokeWidth=2;dashed=1;fontSize=17;fontColor=#254866;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;startFill=0;startSize=18;endArrow=ERzeroToMany;endFill=0;endSize=18;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="890" y="318.0" />
+              <mxPoint x="890" y="1766.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="user-shortlist" value="saves" edge="1" parent="1" source="users-id" target="saved_courses-user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#557D9F;strokeWidth=2;dashed=1;fontSize=17;fontColor=#254866;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;startFill=0;startSize=18;endArrow=ERzeroToMany;endFill=0;endSize=18;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2615" y="318.0" />
+              <mxPoint x="2615" y="1734.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="note-0" value="ROLES: users.role = admin (college staff: manages content, handles enquiries) or user (student who signed up: submits and tracks own enquiries)." style="text;html=0;align=left;verticalAlign=middle;fontSize=21;fontColor=#405C78;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="60" y="1936" width="4180" height="40" />
         </mxCell>
@@ -2349,7 +2411,7 @@
         <mxCell id="note-3" value="STATUS: enquiries = new / contacted / closed (contacted or closed needs handled_by); news = draft / published (published needs published_at); events = draft / published / cancelled (ends_at &gt;= starts_at)." style="text;html=0;align=left;verticalAlign=middle;fontSize=21;fontColor=#405C78;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="60" y="2056" width="4180" height="40" />
         </mxCell>
-        <mxCell id="note-4" value="All IDs: INT UNSIGNED AUTO_INCREMENT. Fields are required unless marked NULL. updated_at refreshes automatically. Deactivate referenced records (is_active = 0) instead of deleting them." style="text;html=0;align=left;verticalAlign=middle;fontSize=21;fontColor=#405C78;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="note-4" value="Surrogate IDs: INT UNSIGNED AUTO_INCREMENT. Fields are required unless marked NULL. updated_at refreshes automatically. Deactivate referenced records (is_active = 0) instead of deleting them." style="text;html=0;align=left;verticalAlign=middle;fontSize=21;fontColor=#405C78;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="60" y="2096" width="4180" height="40" />
         </mxCell>
       </root>

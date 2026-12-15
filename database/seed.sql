@@ -53,6 +53,23 @@ SET @bus  = (SELECT id FROM departments WHERE slug = 'business-management');
 SET @eng  = (SELECT id FROM departments WHERE slug = 'engineering');
 SET @arts = (SELECT id FROM departments WHERE slug = 'arts-humanities');
 
+-- Fictional faculty profiles -------------------------------------------------
+INSERT INTO faculty
+  (department_id, full_name, designation, qualifications, specialization, bio, email, created_by)
+VALUES
+  (@cs, 'Dr. Amina Rahman', 'Associate Professor', 'PhD in Computer Science',
+   'Software engineering and databases', 'Amina teaches database design and supervises student software projects.',
+   'amina.rahman@greenfield.example', @admin),
+  (@bus, 'Nadia Sen', 'Lecturer', 'MBA in Marketing',
+   'Consumer research and digital marketing', 'Nadia uses case studies and local business projects in her courses.',
+   'nadia.sen@greenfield.example', @admin),
+  (@eng, 'Dr. Omar Karim', 'Senior Lecturer', 'PhD in Electrical Engineering',
+   'Power systems and renewable energy', 'Omar leads practical sessions on energy systems and circuit design.',
+   'omar.karim@greenfield.example', @admin),
+  (@arts, 'Maya Das', 'Lecturer', 'MA in Visual Communication',
+   'Typography and editorial design', 'Maya teaches visual communication through studio projects.',
+   'maya.das@greenfield.example', @admin);
+
 -- Courses --------------------------------------------------------------------
 -- Columns: department, name, slug, level, short description, description,
 -- months, award, eligibility, study areas (one per line), careers (one per

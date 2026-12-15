@@ -1,12 +1,12 @@
 # College Website Database Design
 
-The `college_website` database stores accounts, the academic catalog, admission enquiries and all content the admin panel manages. It has **14 tables** and supports **two roles**: `admin` (college staff) and `user` (a student who signs up).
+The `college_website` database stores accounts, the academic catalog, admission enquiries and all content the admin panel manages. It has **15 tables** and supports **two roles**: `admin` (college staff) and `user` (a student who signs up).
 
 | File | Purpose |
 | --- | --- |
 | `database/schema.sql` | The executable definition. Import this. |
 | `docs/college-expanded-schema.mmd` | Mermaid ER source for the diagrams (hand-edited, kept in step with the SQL) |
-| `docs/college-expanded-schema.dbml` | Generated for [dbdiagram.io](https://dbdiagram.io); all 30 references |
+| `docs/college-expanded-schema.dbml` | Generated for [dbdiagram.io](https://dbdiagram.io) with all 32 references |
 | `docs/college-expanded-schema.drawio` | Generated, editable in diagrams.net |
 | `docs/college-schema.png` / `.svg` | Generated one-page overview of every table |
 
@@ -33,7 +33,10 @@ All sign-ins use the single `users` table. The `role` column decides what a pers
 | Browse courses, departments, news, events, gallery | ✓ | ✓ | ✓ |
 | Submit an admission enquiry | ✓ | ✓ (form prefilled) | — |
 | See own enquiries and their status ("My enquiries") | — | ✓ | — |
-| Edit own profile, reset own password | — | ✓ | ✓ |
+| Compare available courses | ✓ | ✓ | ✓ |
+| Manage own saved courses | — | ✓ | — |
+| Edit own name and optional phone | — | ✓ | — |
+| Recover a forgotten password (planned) | — | ✓ | ✓ |
 | View and follow up all enquiries, write private notes | — | — | ✓ |
 | Manage departments, courses, faculty, news, events, gallery, testimonials, achievements, hero slides | — | — | ✓ |
 | Edit site settings (contact details, map) | — | — | ✓ |
@@ -61,6 +64,8 @@ erDiagram
     departments |o--o{ achievements : recognizes
     courses ||--o{ admission_enquiries : interests
     courses |o--o{ testimonials : features
+    users ||--o{ saved_courses : saves
+    courses ||--o{ saved_courses : shortlisted_as
     admission_enquiries ||--o{ enquiry_notes : logs
 ```
 
@@ -75,10 +80,11 @@ Not drawn: `created_by` and `updated_by` on the nine content tables, plus `site_
 | Academics | `departments` | Academic departments | Department filter, department pages, enquiry form |
 | Academics | `courses` | Course catalog | Course cards, live search, details page, featured courses |
 | Academics | `faculty` | Teaching staff | Faculty directory |
+| Academics | `saved_courses` | Private student shortlist | Saved courses and comparison |
 | Admissions | `admission_enquiries` | Enquiry form submissions | Admission enquiry form, "My enquiries", admin enquiry list |
 | Admissions | `enquiry_notes` | Staff follow-up history | Enquiry details and follow-up |
-| Content | `news` | Articles | Latest news |
-| Content | `events` | Dated events | Upcoming events |
+| Content | `news` | Articles | Home feed, news archive and article pages |
+| Content | `events` | Dated events | Home feed, upcoming/past directories and event pages |
 | Content | `gallery_images` | Campus photos | Gallery with lightbox and category filter |
 | Content | `testimonials` | Student quotes | Testimonials carousel |
 | Content | `achievements` | Student achievements | Achievements section |
@@ -104,6 +110,11 @@ Dark/light mode is saved in the browser's `localStorage`, and CSRF tokens and fo
 | `is_active` | BOOLEAN | | No | 1 | 0 blocks sign-in |
 | `last_login_at` | DATETIME | | Yes | NULL | |
 | `created_at`, `updated_at` | TIMESTAMP | | No | now | `updated_at` refreshes automatically |
+
+Students edit `full_name` and the optional `phone` from **My account → Edit profile**.
+An empty phone is stored as `NULL`. The editor takes the account ID from the session and
+checks the active student record and its contact details under a row lock before saving.
+New enquiry forms prefill these values. Previously submitted enquiries keep their copies.
 
 ### password_resets
 
@@ -172,6 +183,19 @@ Dark/light mode is saved in the browser's `localStorage`, and CSRF tokens and fo
 | `is_active` | BOOLEAN | | No | Default 1 |
 | `created_by` / `updated_by`, `created_at`, `updated_at` | | | | As above |
 
+### saved_courses
+
+| Column | Type | Key | Notes |
+| --- | --- | --- | --- |
+| `user_id` | INT UNSIGNED | PK (composite), FK → users | The application uses the active student from the session |
+| `course_id` | INT UNSIGNED | PK (composite), FK → courses | One bookmark per student and course |
+| `saved_at` | TIMESTAMP | | The initial save time |
+
+Removing a bookmark deletes only the link. Both foreign keys cascade on deletion, and
+deactivation keeps existing links so they can be removed or restored to use when reactivated.
+The public comparison reads active courses and departments directly. To upgrade an older
+installation, select the existing database and import `database/migrations/001-saved-courses.sql`.
+
 ### admission_enquiries
 
 A request for information. It is not an application, a confirmed enrollment or a reserved seat.
@@ -209,6 +233,15 @@ Rows are only ever added, never edited. Each row is a private note, a status cha
 
 Change status and write the history row in one transaction:
 
+Implemented in `app/admin-enquiries.php` and `public/admin/enquiry.php`.
+The application locks the enquiry, checks a revision derived from the current status,
+owner, update timestamp and latest history ID, then validates that the acting staff
+member and selected owner are active admins. Assignment changes are recorded as a
+separate plain-text history note, including old/new staff names and IDs. Status changes
+and the optional staff note form another row in the same transaction. No columns or
+migrations were needed. Notes remain append-only and are excluded from student queries.
+See [Enquiry management](enquiry-management.md) for conflict handling and verification.
+
 ```sql
 START TRANSACTION;
 UPDATE admission_enquiries SET status = :new, handled_by = :admin_id WHERE id = :id;
@@ -244,6 +277,11 @@ COMMIT;
 | `image_path` | VARCHAR(255) | | Yes | |
 | `status` | ENUM('draft','published','cancelled') | | No | Default `draft`. Upcoming or past is worked out from the dates. |
 | `created_by` / `updated_by`, `created_at`, `updated_at` | | | | |
+
+The [publishing editors](publishing.md) enter dates in UTC. The current time determines
+when scheduled news becomes public and when events move to the past directory. Public
+event pages support both Published and Cancelled. The home feed includes Published events
+whose end time has yet to pass.
 
 ### gallery_images
 
@@ -352,10 +390,17 @@ INSERT INTO site_settings (setting_key, setting_value, label) VALUES
 | --- | --- | --- |
 | Almost all | RESTRICT | A referenced department, course or admin cannot disappear from under its records |
 | `password_resets.user_id` | CASCADE | Tokens are useless without their user |
+| `saved_courses.user_id` and `saved_courses.course_id` | CASCADE | Remove orphaned bookmarks if either referenced record is deleted |
 | `enquiry_notes.enquiry_id` | CASCADE | Removing a spam enquiry removes its notes |
 | `admission_enquiries.user_id` | SET NULL | Deleting a student account keeps their enquiries as guest enquiries |
 
 Deactivating a department does not deactivate its courses. Public queries and form validation must require both the department and the course to be active. A course that already has enquiries cannot move to another department, because the composite key would break. Create a new course and deactivate the old one instead.
+
+The [catalog editors](catalog-management.md) use these rules and write the administrator ID
+to `created_by` or `updated_by`. They keep slugs fixed after creation, validate the complete
+fee group, and use a row lock and revision check when editing. Enquiry insertion checks the
+current course and department visibility in the same SQL statement that writes the enquiry.
+Staff and students retain access to their enquiry history when a course is inactive.
 
 ## Indexes
 

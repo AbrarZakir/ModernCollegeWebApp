@@ -132,6 +132,28 @@ main:focus { outline: none; }
 
 .button-row { display: flex; flex-wrap: wrap; gap: .75rem; margin: 2rem 0 0; }
 
+.subnav { margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); }
+.subnav ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0; padding: 0; list-style: none; }
+.subnav a { display: block; padding: .65rem .2rem; text-decoration: none; border-bottom: 3px solid transparent; }
+.subnav a:hover, .subnav [aria-current] { border-color: var(--text); }
+.subnav [aria-current] { font-weight: 700; }
+.inline-filter { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; margin-bottom: 1.75rem; }
+.inline-filter .field { flex: 0 1 20rem; max-width: 100%; min-width: 0; margin: 0; }
+.info-card { padding: 1.25rem; overflow-wrap: anywhere; }
+.info-card p:last-child { margin-bottom: 0; }
+.faculty-photo { width: 6rem; height: 6rem; margin-bottom: 1rem; border-radius: var(--radius-sm); object-fit: cover; }
+.course-actions { display: grid; gap: .65rem; margin-top: 1rem; }
+.shortlist { margin: 0; padding: 0; display: grid; gap: .75rem; list-style: none; }
+.shortlist-row { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 1rem; }
+.shortlist-row h2 { font-size: 1.2rem; margin-bottom: .25rem; }
+.comparison-form { margin-bottom: 2rem; }
+.comparison-scroll { overflow-x: auto; }
+.comparison-table { border-collapse: collapse; width: 100%; }
+.comparison-table th, .comparison-table td { min-width: 180px; padding: 1rem; text-align: left; vertical-align: top; border: 1px solid var(--border); }
+.comparison-table th:first-child { min-width: 115px; }
+.comparison-table th { background: var(--surface-alt); }
+.comparison-table td { min-width: 200px; overflow-wrap: anywhere; }
+
 /* 4. Buttons, pills, cards ---------------------------------------------------- */
 .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
@@ -357,7 +379,7 @@ label, .label { font-size: .875rem; font-weight: 700; }
 .req { color: inherit; }
 .optional { color: var(--muted); font-weight: 400; }
 
-input[type="text"], input[type="email"], input[type="tel"], input[type="password"], input[type="search"], select, textarea {
+input[type="text"], input[type="email"], input[type="tel"], input[type="password"], input[type="search"], input[type="datetime-local"], select, textarea {
     width: 100%; min-height: 48px; padding: .65rem .9rem;
     font: inherit; color: var(--text); background: var(--surface);
     border: 1px solid var(--border); border-radius: var(--radius-sm);
@@ -471,6 +493,31 @@ select:disabled { background-color: var(--surface-alt); color: var(--muted); cur
 .followup { display: flex; align-items: center; justify-content: space-between; padding: 1.4rem 1.25rem; border-radius: var(--radius-sm); background: var(--surface-alt); font-weight: 700; }
 .followup span:last-child { font-size: 1.25rem; }
 
+/* Enquiry management uses the shared fields, cards and responsive tables. */
+.admin-filters { display: grid; gap: 1rem; margin-bottom: 2rem; }
+.admin-filters .field { margin: 0; min-width: 0; }
+.admin-filters .button-row { grid-column: 1 / -1; }
+.admin-enquiry-layout { display: grid; gap: 2rem; align-items: start; }
+.admin-enquiry-layout > * { min-width: 0; }
+.enquiry-history { grid-column: 1 / -1; }
+.admin-enquiry-table td { overflow-wrap: anywhere; }
+.admin-catalog-table td { overflow-wrap: anywhere; }
+.admin-row-actions { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+.admin-editor { max-width: 64rem; }
+.admin-editor-group { min-width: 0; margin: 0 0 1.5rem; padding: 1.25rem; }
+.admin-editor-group legend { padding: 0 .4rem; font-size: 1.1rem; font-weight: 700; }
+.admin-editor-group .field { min-width: 0; }
+.admin-editor-group .field-hint { overflow-wrap: anywhere; }
+.history-list { list-style: none; padding: 0; display: grid; gap: 1rem; }
+.history-list li { padding: 1.25rem; overflow-wrap: anywhere; }
+.history-list p:last-child { margin-bottom: 0; }
+@media (min-width: 700px) { .admin-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1200px) {
+    .admin-filters { grid-template-columns: 2fr 1fr 1.5fr 1.5fr; }
+    .admin-catalog-filters { grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)); }
+    .admin-enquiry-layout { grid-template-columns: minmax(0, 1.4fr) minmax(320px, 1fr); }
+}
+
 /* 12. Tables -------------------------------------------------------------------- */
 .table-wrap { margin-bottom: 3rem; }
 .data-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
@@ -487,6 +534,9 @@ select:disabled { background-color: var(--surface-alt); color: var(--muted); cur
     .data-table td::before { content: attr(data-label); font-weight: 700; color: var(--muted); font-size: .8rem; }
 }
 @media (min-width: 760px) { .table-wrap { overflow-x: auto; } }
+@media (max-width: 759px) {
+    .admin-enquiry-table td, .admin-catalog-table td { grid-template-columns: 6.5rem minmax(0, 1fr); }
+}
 
 /* 13. Footer, back-to-top ------------------------------------------------------- */
 .site-footer { margin-top: 3rem; background: var(--surface-alt); font-size: .95rem; }

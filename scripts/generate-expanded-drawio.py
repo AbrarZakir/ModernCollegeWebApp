@@ -25,12 +25,11 @@ for name, body in re.findall(r'^    (\w+) \{\n(.*?)^    \}', source, re.M | re.S
             datatype = 'DECIMAL(10,2)'
         rows.append((datatype, field, key or '', note or ''))
     tables[name] = rows
-assert len(tables) == 14
 
 W, HEADER, ROW, GAP = 660, 52, 32, 80
 COLUMNS = [  # (x, tables stacked top to bottom)
     (60, ['departments', 'faculty', 'achievements']),
-    (920, ['courses', 'testimonials']),
+    (920, ['courses', 'testimonials', 'saved_courses']),
     (1780, ['admission_enquiries', 'enquiry_notes', 'site_settings']),
     (2640, ['users', 'password_resets', 'news']),
     (3500, ['hero_slides', 'events', 'gallery_images']),
@@ -66,7 +65,7 @@ def vertex(identifier, value, x, y, w, h, style, parent='1'):
 
 vertex('title', 'COLLEGE WEBSITE DATABASE SCHEMA', 60, 40, 4000, 60,
        'text;html=0;align=left;fontSize=40;fontStyle=1;fontColor=#17395D;')
-vertex('subtitle', 'college_website | 14 tables | MariaDB / XAMPP | Roles: admin, user | '
+vertex('subtitle', f'college_website | {len(tables)} tables | MariaDB / XAMPP | Roles: admin, user | '
        'PK: Primary key | FK: Foreign key | UK: Unique | NULL: Optional',
        60, 110, 4000, 45, 'text;html=0;align=left;fontSize=23;fontColor=#52667F;')
 
@@ -173,6 +172,10 @@ edge('admin-notes', 'users', 'enquiry_notes', 'created_by', 'writes (admin)',
      waypoints=[(left('users') - 130, user_id), (left('users') - 130, center('enquiry_notes', 'created_by'))])
 edge('user-resets', 'users', 'password_resets', 'user_id', 'requests', target_side='right',
      waypoints=[(right('users') + 40, user_id), (right('users') + 40, center('password_resets', 'user_id'))])
+edge('course-shortlist', 'courses', 'saved_courses', 'course_id', 'shortlisted as', side='left',
+     waypoints=[(left('courses') - 30, course_id), (left('courses') - 30, center('saved_courses', 'course_id'))])
+edge('user-shortlist', 'users', 'saved_courses', 'user_id', 'saves', side='left', target_side='right',
+     waypoints=[(left('users') - 25, user_id), (left('users') - 25, center('saved_courses', 'user_id'))])
 
 notes = [
     'ROLES: users.role = admin (college staff: manages content, handles enquiries) or user (student who signed up: submits and tracks own enquiries).',
@@ -181,7 +184,7 @@ notes = [
     'INTEGRITY: Enquiry (course_id, preferred_department_id) must match courses (id, department_id). Guests may enquire with user_id NULL.',
     'STATUS: enquiries = new / contacted / closed (contacted or closed needs handled_by); news = draft / published (published needs published_at); '
     'events = draft / published / cancelled (ends_at >= starts_at).',
-    'All IDs: INT UNSIGNED AUTO_INCREMENT. Fields are required unless marked NULL. updated_at refreshes automatically. '
+    'Surrogate IDs: INT UNSIGNED AUTO_INCREMENT. Fields are required unless marked NULL. updated_at refreshes automatically. '
     'Deactivate referenced records (is_active = 0) instead of deleting them.',
 ]
 for i, note in enumerate(notes):

@@ -4,14 +4,19 @@
 declare(strict_types=1);
 
 require __DIR__ . '/../app/bootstrap.php';
+require __DIR__ . '/../app/saved-courses.php';
 
-$slug = (string) ($_GET['slug'] ?? '');
-$course = preg_match('/^[a-z0-9-]{1,180}$/', $slug) ? find_course_by_slug($slug) : null;
+$slug = $_GET['slug'] ?? '';
+$course = is_string($slug) && preg_match('/^[a-z0-9-]{1,180}$/D', $slug) ? find_course_by_slug($slug) : null;
 if ($course === null) {
     abort(404, 'This course does not exist or is no longer offered.');
 }
 $fee = format_fee($course);
 $enquireUrl = url('enquiry.php?course=' . rawurlencode($course['slug']));
+$viewer = current_user();
+$savedCourse = $viewer && $viewer['role'] === ROLE_USER ? student_has_saved_course((int) $viewer['id'], (int) $course['id']) : null;
+$shortlistNotice = take_flash('shortlist_notice');
+$compareUrl = url('compare.php?' . http_build_query(['course' => [$course['slug']]]));
 
 $title = $course['name'];
 $description = $course['short_description'];
@@ -30,11 +35,12 @@ require VIEW_DIR . '/header.php';
         <h1><?= e($course['name']) ?></h1>
         <p class="lead"><?= e($course['short_description']) ?></p>
         <p class="pill-row">
-            <a class="pill" href="<?= e(url('courses.php?department=' . rawurlencode($course['department_slug']))) ?>"><?= e($course['department_name']) ?></a>
+            <a class="pill" href="<?= e(url('department.php?slug=' . rawurlencode($course['department_slug']))) ?>"><?= e($course['department_name']) ?></a>
             <span class="pill"><?= e(COURSE_LEVELS[$course['level']] ?? '') ?></span>
         </p>
     </section>
 
+    <?php if ($shortlistNotice): ?><p class="notice" role="status"><?= e($shortlistNotice) ?></p><?php endif; ?>
     <div class="detail-layout">
         <article>
             <figure class="detail-media">
@@ -82,6 +88,20 @@ require VIEW_DIR . '/header.php';
             </dl>
             <a class="btn btn-primary btn-block" href="<?= e($enquireUrl) ?>">Enquire about this course</a>
             <p class="small muted">An enquiry is a request for information, not an application.</p>
+            <div class="course-actions">
+                <a href="<?= e($compareUrl) ?>">Compare with another course</a>
+                <?php if ($savedCourse !== null): ?>
+                    <form method="post" action="<?= e(url('account/saved.php')) ?>">
+                        <?= csrf_field() ?>
+                        <input type="hidden" name="course_id" value="<?= (int) $course['id'] ?>">
+                        <input type="hidden" name="course_slug" value="<?= e($course['slug']) ?>">
+                        <button class="btn btn-secondary btn-sm" type="submit" name="action" value="<?= $savedCourse ? 'remove' : 'save' ?>"><?= $savedCourse ? 'Remove from saved courses' : 'Save course' ?></button>
+                    </form>
+                    <?php if ($savedCourse): ?><a href="<?= e(url('account/saved.php')) ?>">View saved courses</a><?php endif; ?>
+                <?php elseif (!$viewer): ?>
+                    <a href="<?= e(url('login.php?next=' . rawurlencode(url('course.php?slug=' . rawurlencode($course['slug']))))) ?>">Sign in to save this course</a>
+                <?php endif; ?>
+            </div>
         </aside>
     </div>
 

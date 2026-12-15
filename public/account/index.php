@@ -5,10 +5,7 @@ declare(strict_types=1);
 
 require __DIR__ . '/../../app/bootstrap.php';
 
-$user = require_login();
-if ($user['role'] === ROLE_ADMIN) {
-    redirect('admin/'); // staff have their own dashboard
-}
+$user = require_student();
 $enquiries = enquiries_for_user((int) $user['id']);
 $success = take_flash('success');
 
@@ -21,7 +18,7 @@ require VIEW_DIR . '/header.php';
             <ol><li><a href="<?= e(url()) ?>">Home</a></li><li aria-current="page">My account</li></ol>
         </nav>
         <h1>Hello, <?= e(strtok($user['full_name'], ' ')) ?></h1>
-        <p class="lead">Track your admission enquiries and see your details.</p>
+        <p class="lead">Track your admission enquiries and manage your details.</p>
     </section>
 
     <?php if ($success): ?><p class="notice notice-success" role="status"><?= e($success) ?></p><?php endif; ?>
@@ -50,7 +47,13 @@ require VIEW_DIR . '/header.php';
                         <?php foreach ($enquiries as $enquiry): ?>
                             <tr>
                                 <td data-label="Reference"><span class="mono"><?= e($enquiry['reference_no']) ?></span></td>
-                                <td data-label="Course"><a href="<?= e(url('course.php?slug=' . rawurlencode($enquiry['course_slug']))) ?>"><?= e($enquiry['course_name']) ?></a></td>
+                                <td data-label="Course">
+                                    <?php if ($enquiry['course_visible']): ?>
+                                        <a href="<?= e(url('course.php?slug=' . rawurlencode($enquiry['course_slug']))) ?>"><?= e($enquiry['course_name']) ?></a>
+                                    <?php else: ?>
+                                        <?= e($enquiry['course_name']) ?>
+                                    <?php endif; ?>
+                                </td>
                                 <td data-label="Department"><?= e($enquiry['department_name']) ?></td>
                                 <td data-label="Sent"><?= e(format_date($enquiry['created_at'])) ?></td>
                                 <td data-label="Status"><span class="status status-<?= e($enquiry['status']) ?>"><?= e(ENQUIRY_STATUSES[$enquiry['status']] ?? $enquiry['status']) ?></span></td>
@@ -71,6 +74,10 @@ require VIEW_DIR . '/header.php';
                 <div><dt>Phone</dt><dd><?= e($user['phone'] ?: 'Not given') ?></dd></div>
                 <div><dt>Member since</dt><dd><?= e(format_date($user['created_at'])) ?></dd></div>
             </dl>
+            <div class="button-row">
+                <a class="btn btn-secondary btn-sm" href="<?= e(url('account/profile.php')) ?>">Edit profile</a>
+                <a class="btn btn-secondary btn-sm" href="<?= e(url('account/saved.php')) ?>">Saved courses</a>
+            </div>
         </aside>
     </div>
 </div>

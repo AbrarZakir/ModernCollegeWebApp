@@ -2,8 +2,7 @@
 /**
  * Admin dashboard (wireframe 17; role 'admin' only): totals, enquiry
  * follow-up counts, recent admission enquiries and newest accounts.
- * Read-only for now: editing content and updating enquiry status are the
- * next admin features to build.
+ * Links to the enquiry inbox and individual follow-up records.
  */
 
 declare(strict_types=1);
@@ -15,8 +14,9 @@ $admin = require_admin();
 $stats = db()->query(
     "SELECT
         (SELECT COUNT(*) FROM admission_enquiries)                                    AS total_enquiries,
-        (SELECT COUNT(*) FROM courses WHERE is_active = 1)                            AS active_courses,
-        (SELECT COUNT(*) FROM news WHERE status = 'published')                        AS published_news,
+        (SELECT COUNT(*) FROM courses c JOIN departments d ON d.id = c.department_id
+          WHERE c.is_active = 1 AND d.is_active = 1)                                    AS active_courses,
+        (SELECT COUNT(*) FROM news WHERE status = 'published' AND published_at <= UTC_TIMESTAMP()) AS published_news,
         (SELECT COUNT(*) FROM events WHERE status = 'published' AND ends_at >= UTC_TIMESTAMP()) AS upcoming_events,
         (SELECT COUNT(*) FROM admission_enquiries WHERE status = 'new')               AS status_new,
         (SELECT COUNT(*) FROM admission_enquiries WHERE status = 'contacted')         AS status_contacted,
@@ -25,7 +25,7 @@ $stats = db()->query(
 )->fetch();
 
 $enquiries = db()->query(
-    'SELECT e.reference_no, e.full_name, e.email, e.phone, e.status, e.created_at, e.user_id,
+    'SELECT e.id, e.reference_no, e.full_name, e.email, e.phone, e.status, e.created_at, e.user_id,
             c.name AS course_name, d.name AS department_name
        FROM admission_enquiries e
        JOIN courses c     ON c.id = e.course_id
@@ -60,7 +60,7 @@ require VIEW_DIR . '/admin-header.php';
     <div class="followup"><span>Closed</span><span><?= (int) $stats['status_closed'] ?></span></div>
 </div>
 
-<h2>Recent admission enquiries</h2>
+<div class="section-head"><h2>Recent admission enquiries</h2><a href="<?= e(url('admin/enquiries.php')) ?>">View all enquiries</a></div>
 <?php if (!$enquiries): ?>
     <p class="muted">No enquiries yet.</p>
 <?php else: ?>
@@ -78,7 +78,7 @@ require VIEW_DIR . '/admin-header.php';
                     <td data-label="Course"><?= e($enquiry['course_name']) ?><br><span class="small muted"><?= e($enquiry['department_name']) ?></span></td>
                     <td data-label="Status"><span class="status status-<?= e($enquiry['status']) ?>"><?= e(ucfirst($enquiry['status'])) ?></span></td>
                     <td data-label="Received"><?= e(format_date($enquiry['created_at'], 'j M Y, H:i')) ?></td>
-                    <td data-label="Reference"><span class="mono"><?= e($enquiry['reference_no']) ?></span></td>
+                    <td data-label="Reference"><a class="mono" href="<?= e(url('admin/enquiry.php?id=' . (int) $enquiry['id'])) ?>"><?= e($enquiry['reference_no']) ?></a></td>
                 </tr>
             <?php endforeach; ?>
             </tbody>

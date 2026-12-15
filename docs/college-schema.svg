@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="4280" height="2326" viewBox="0 0 4280 2326">
 <title>College website relational database schema</title>
-<desc>14 tables with all columns, SQL types, keys and foreign-key targets. Users have the role admin or user.</desc>
+<desc>15 tables with all columns, SQL types, keys and foreign-key targets. Users have the role admin or user.</desc>
 <rect width="4280" height="2326" fill="#f5f8fc"/>
 <text x="65" y="50" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">COLLEGE WEBSITE</text>
 <text x="65" y="86" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">Relational Database Schema</text>
-<text x="65" y="158" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">college_website  |  14 tables  |  MariaDB / XAMPP  |  InnoDB  |  utf8mb4  |  Roles: admin, user</text>
+<text x="65" y="158" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">college_website  |  15 tables  |  MariaDB / XAMPP  |  InnoDB  |  utf8mb4  |  Roles: admin, user</text>
 <rect x="65" y="214" width="26" height="26" rx="4" fill="#6b3a8c" stroke="none" stroke-width="2"/>
 <text x="101" y="216" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">Accounts</text>
 <rect x="253.0" y="214" width="26" height="26" rx="4" fill="#174c83" stroke="none" stroke-width="2"/>
@@ -521,6 +521,27 @@
 <text x="1479" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
 <text x="1535" y="1621" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">created_at</text>
 <text x="1810" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
+<rect x="1465" y="1694" width="650" height="202" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
+<rect x="1465" y="1694" width="650" height="54" rx="0" fill="#174c83" stroke="none" stroke-width="2"/>
+<text x="1485" y="1707" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">saved_courses</text>
+<rect x="1466" y="1748" width="648" height="34" rx="0" fill="#eaf0f7" stroke="none" stroke-width="2"/>
+<text x="1479" y="1756" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">KEY</text>
+<text x="1535" y="1756" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">COLUMN</text>
+<text x="1810" y="1756" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" dominant-baseline="text-before-edge" fill="#53677f">TYPE / REFERENCES</text>
+<rect x="1466" y="1782" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1782" x2="2115" y2="1782" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1792" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="1535" y="1791" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">user_id</text>
+<text x="1810" y="1792" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ users</text>
+<rect x="1466" y="1820" width="648" height="38" rx="0" fill="#f0f7fe" stroke="none" stroke-width="2"/>
+<line x1="1465" y1="1820" x2="2115" y2="1820" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1830" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd">PK</text>
+<text x="1535" y="1829" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" dominant-baseline="text-before-edge" fill="#172b43">course_id</text>
+<text x="1810" y="1830" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#087e85">→ courses</text>
+<line x1="1465" y1="1858" x2="2115" y2="1858" stroke="#d8e2ed" stroke-width="1"/>
+<text x="1479" y="1868" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" dominant-baseline="text-before-edge" fill="#2875bd"></text>
+<text x="1535" y="1867" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" dominant-baseline="text-before-edge" fill="#172b43">saved_at</text>
+<text x="1810" y="1868" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" dominant-baseline="text-before-edge" fill="#53677f">TIMESTAMP</text>
 <rect x="2165" y="290" width="650" height="620" rx="0" fill="#ffffff" stroke="#d8e2ed" stroke-width="2"/>
 <rect x="2165" y="290" width="650" height="54" rx="0" fill="#0b6e73" stroke="none" stroke-width="2"/>
 <text x="2185" y="303" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" dominant-baseline="text-before-edge" fill="#ffffff">admission_enquiries</text>

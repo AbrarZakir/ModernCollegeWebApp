@@ -13,12 +13,12 @@ declare(strict_types=1);
 $adminActive ??= 'dashboard';
 $adminSections = [
     'dashboard'    => ['Dashboard', url('admin/')],
-    'departments'  => ['Departments', null],
-    'courses'      => ['Courses', null],
-    'faculty'      => ['Faculty', null],
-    'enquiries'    => ['Admission enquiries', null],
-    'news'         => ['News', null],
-    'events'       => ['Events', null],
+    'departments'  => ['Departments', url('admin/catalog.php?section=departments')],
+    'courses'      => ['Courses', url('admin/catalog.php?section=courses')],
+    'faculty'      => ['Faculty', url('admin/catalog.php?section=faculty')],
+    'enquiries'    => ['Admission enquiries', url('admin/enquiries.php')],
+    'news'         => ['News', url('admin/catalog.php?section=news')],
+    'events'       => ['Events', url('admin/catalog.php?section=events')],
     'gallery'      => ['Gallery', null],
     'testimonials' => ['Testimonials', null],
     'achievements' => ['Achievements', null],
@@ -45,6 +45,9 @@ $adminSections = [
     </script>
     <link rel="stylesheet" href="<?= e(asset('css/style.css')) ?>">
     <script src="<?= e(asset('js/main.js')) ?>" defer></script>
+    <?php foreach ($scripts ?? [] as $script): ?>
+        <script src="<?= e(asset('js/' . $script)) ?>" defer></script>
+    <?php endforeach; ?>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>

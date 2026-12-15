@@ -5,8 +5,8 @@ This first design draft follows the expanded 10-table college website plan
 provided in this chat, including a single-role administrator panel.
 
 SCHEMA UPDATE (December 2026) — READ FIRST
-The database has since moved to 14 tables with two roles (see
-docs/database-design.md). The boards in this pack predate that change:
+The current database supports two roles. See docs/database-design.md for
+the current schema. The boards in this pack predate that change:
   - Accounts: one `users` table with role = admin or user. A "user" is a
     student who signs up. Admin screens are unchanged; admins now sign in
     through the same users table.

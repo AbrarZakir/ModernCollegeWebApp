@@ -1,5 +1,5 @@
 // college_website — paste into https://dbdiagram.io
-// Generated from the live MySQL database (2026-12-08)
+// Compact schema reference. See database/schema.sql for the executable definition.
 
 Project college_website {
   database_type: 'MySQL'
@@ -64,6 +64,20 @@ Table password_resets {
   used_at datetime
   created_at timestamp [not null, default: `current_timestamp()`]
 }
+
+Table saved_courses {
+  user_id "int unsigned" [not null]
+  course_id "int unsigned" [not null]
+  saved_at timestamp [not null, default: `CURRENT_TIMESTAMP`]
+
+  indexes {
+    (user_id, course_id) [pk]
+    course_id [name: 'idx_saved_courses_course']
+  }
+}
+
+Ref: saved_courses.user_id > users.id [delete: cascade, update: restrict]
+Ref: saved_courses.course_id > courses.id [delete: cascade, update: restrict]
 
 Table site_settings {
   setting_key varchar(60) [pk]

@@ -1,8 +1,8 @@
 erDiagram
-    %% College website database: 14 tables, MariaDB 10.4+ through XAMPP.
+    %% College website database: 15 tables, MariaDB 10.4+ through XAMPP.
     %% Source of truth for the diagrams. database/schema.sql must list the same
     %% tables and columns; run scripts/check-schema-sync.py after changing either.
-    %% All ID and foreign-key INT columns are UNSIGNED and IDs are AUTO_INCREMENT.
+    %% All ID and foreign-key INT columns are UNSIGNED. Surrogate IDs are AUTO_INCREMENT.
     %% Fields are NOT NULL unless the comment says nullable.
     %% Enquiry (course_id, preferred_department_id) must match courses (id, department_id).
     %% created_by / updated_by on content tables reference users.id; those audit
@@ -18,6 +18,8 @@ erDiagram
     departments |o..o{ achievements : recognizes
     courses ||..o{ admission_enquiries : interests
     courses |o..o{ testimonials : features
+    users ||--o{ saved_courses : saves
+    courses ||--o{ saved_courses : shortlisted_as
     admission_enquiries ||..o{ enquiry_notes : logs
 
     users {
@@ -99,6 +101,12 @@ erDiagram
         INT updated_by FK "nullable"
         TIMESTAMP created_at
         TIMESTAMP updated_at
+    }
+
+    saved_courses {
+        INT user_id PK "FK to users"
+        INT course_id PK "FK to courses"
+        TIMESTAMP saved_at
     }
 
     admission_enquiries {

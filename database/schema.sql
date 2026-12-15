@@ -2,7 +2,7 @@
 -- College website database schema
 -- =============================================================================
 -- Target : MariaDB 10.4+ (XAMPP); tested on MariaDB 10.4.28. Not tested on MySQL.
--- Tables : 14 (accounts, academics, admissions, public content, settings)
+-- Tables : 15 (accounts, academics, admissions, public content, settings)
 -- Import : once, into a new database, using phpMyAdmin or the MariaDB client.
 --          Existing tables are never dropped; a repeat import fails visibly.
 --          Later structural changes belong in explicit migration scripts.
@@ -210,6 +210,24 @@ CREATE TABLE faculty (
     CONSTRAINT chk_faculty_full_name CHECK (CHAR_LENGTH(TRIM(full_name)) >= 2),
     CONSTRAINT chk_faculty_email CHECK (email IS NULL OR email LIKE '%_@_%'),
     CONSTRAINT chk_faculty_active CHECK (is_active IN (0, 1))
+) ENGINE = InnoDB
+  DEFAULT CHARACTER SET = utf8mb4
+  COLLATE = utf8mb4_unicode_ci;
+
+-- One bookmark per student and course, with the original save time.
+CREATE TABLE saved_courses (
+    user_id INT UNSIGNED NOT NULL,
+    course_id INT UNSIGNED NOT NULL,
+    saved_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    PRIMARY KEY (user_id, course_id),
+    INDEX idx_saved_courses_course (course_id),
+    CONSTRAINT fk_saved_courses_user
+        FOREIGN KEY (user_id) REFERENCES users (id)
+        ON DELETE CASCADE ON UPDATE RESTRICT,
+    CONSTRAINT fk_saved_courses_course
+        FOREIGN KEY (course_id) REFERENCES courses (id)
+        ON DELETE CASCADE ON UPDATE RESTRICT
 ) ENGINE = InnoDB
   DEFAULT CHARACTER SET = utf8mb4
   COLLATE = utf8mb4_unicode_ci;

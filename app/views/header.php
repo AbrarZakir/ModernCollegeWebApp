@@ -27,13 +27,11 @@ try {
     $viewer = null; // the error page must render even if the database is down
 }
 $home = url();
-// Campus and News & events link to their sections on the home page until
-// those pages are built.
 $nav = [
     'home'      => ['Home', $home],
     'academics' => ['Academics', url('courses.php')],
     'campus'    => ['Campus', $home . '#campus'],
-    'news'      => ['News & events', $home . '#news-events'],
+    'news'      => ['News & events', url('news.php')],
     'contact'   => ['Contact', '#contact'],
 ];
 ?>

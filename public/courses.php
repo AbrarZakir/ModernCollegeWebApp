@@ -44,6 +44,7 @@ $title = 'Find your course';
 $description = 'Search all courses by name, filter by department and compare the essentials before you enquire.';
 $scripts = ['courses.js'];
 $navActive = 'academics';
+$academicPage = 'courses';
 require VIEW_DIR . '/header.php';
 ?>
 <div class="container">
@@ -54,6 +55,8 @@ require VIEW_DIR . '/header.php';
         <h1>Find your course</h1>
         <p class="lead">Browse programs and compare the essentials before you enquire.</p>
     </section>
+
+    <?php require VIEW_DIR . '/academic-links.php'; ?>
 
     <form class="catalog-filters" id="catalog-filters" method="get" action="<?= e(url('courses.php')) ?>" role="search" aria-label="Course search">
         <div class="field">

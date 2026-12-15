@@ -31,9 +31,13 @@ if (is_post()) {
         $formError = "You have just sent an enquiry. Please wait $wait seconds before sending another.";
     } elseif (!$errors) {
         $reference = create_enquiry($data, $user ? (int) $user['id'] : null);
-        $_SESSION['last_enquiry_at'] = time();
-        flash('enquiry_reference', $reference);
-        redirect('enquiry-success.php');
+        if ($reference !== null) {
+            $_SESSION['last_enquiry_at'] = time();
+            flash('enquiry_reference', $reference);
+            redirect('enquiry-success.php');
+        }
+        $errors['course_id'] = 'This course is no longer available. Please choose another.';
+        $departments = enquiry_form_options();
     }
     if ($errors && !$formError) {
         $formError = count($errors) === 1

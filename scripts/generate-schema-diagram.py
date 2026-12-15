@@ -2,7 +2,7 @@
 
 Reads database/schema.sql (through schema_sql.py), so the picture always shows
 the real tables. Foreign-key rows name the table they point to instead of
-drawing 30 crossing lines. Output: docs/college-schema.png and .svg.
+drawing crossing lines. Output: docs/college-schema.png and .svg.
 Run:  python3 scripts/generate-schema-diagram.py   (needs Pillow)
 """
 from pathlib import Path
@@ -20,7 +20,7 @@ FONT_REGULAR, FONT_BOLD = FONT_DIR / 'Arial.ttf', FONT_DIR / 'Arial Bold.ttf'
 BG, INK, MUTED, GRID, TEAL, BLUE = '#f5f8fc', '#172b43', '#53677f', '#d8e2ed', '#087e85', '#2875bd'
 GROUPS = {  # section: (header colour, tables)
     'Accounts': ('#6b3a8c', ['users', 'password_resets']),
-    'Academics': ('#174c83', ['departments', 'courses', 'faculty']),
+    'Academics': ('#174c83', ['departments', 'courses', 'faculty', 'saved_courses']),
     'Admissions': ('#0b6e73', ['admission_enquiries', 'enquiry_notes']),
     'Public content': ('#3d5a80', ['news', 'events', 'gallery_images', 'testimonials', 'achievements', 'hero_slides']),
     'Settings': ('#5c6670', ['site_settings']),
@@ -28,7 +28,7 @@ GROUPS = {  # section: (header colour, tables)
 LAYOUT = [
     ['users', 'password_resets', 'site_settings', 'hero_slides'],
     ['departments', 'faculty'],
-    ['courses', 'enquiry_notes'],
+    ['courses', 'enquiry_notes', 'saved_courses'],
     ['admission_enquiries', 'news'],
     ['events', 'gallery_images'],
     ['testimonials', 'achievements'],
@@ -132,7 +132,7 @@ for column_index, names in enumerate(LAYOUT):
             hline(x, x + TABLE_W, top)
             text(x + 14, top + 10, key, 19, TEAL if key == 'FK' else BLUE, True)
             text(x + 70, top + 9, col.name, 21, INK, key == 'PK', max_right=x + 340)
-            if key == 'FK':
+            if col.name in fk_target:
                 text(x + 345, top + 10, fk_target[col.name], 19, TEAL, True, max_right=x + 580)
             else:
                 text(x + 345, top + 10, short_type(col.sql_type), 19, MUTED, max_right=x + 580)

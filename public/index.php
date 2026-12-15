@@ -125,7 +125,7 @@ require VIEW_DIR . '/header.php';
                     <?php foreach ($news as $item): ?>
                         <li>
                             <p class="feed-meta">College news &middot; <time datetime="<?= e(format_date($item['published_at'], 'c')) ?>"><?= e(format_date($item['published_at'])) ?></time></p>
-                            <h3><?= e($item['title']) ?></h3>
+                            <h3><a href="<?= e(url('article.php?slug=' . rawurlencode($item['slug']))) ?>"><?= e($item['title']) ?></a></h3>
                             <p><?= e($item['excerpt']) ?></p>
                         </li>
                     <?php endforeach; ?>
@@ -133,6 +133,7 @@ require VIEW_DIR . '/header.php';
             <?php else: ?>
                 <p class="feed-empty">News will appear here soon.</p>
             <?php endif; ?>
+            <p><a href="<?= e(url('news.php')) ?>">All news</a></p>
         </div>
         <div>
             <h2 class="feed-title">Upcoming events</h2>
@@ -144,7 +145,7 @@ require VIEW_DIR . '/header.php';
                                 <time datetime="<?= e(format_date($event['starts_at'], 'c')) ?>"><?= e(format_date($event['starts_at'], 'j M Y, H:i')) ?></time>
                                 &middot; <?= e($event['venue']) ?>
                             </p>
-                            <h3><?= e($event['title']) ?></h3>
+                            <h3><a href="<?= e(url('event.php?slug=' . rawurlencode($event['slug']))) ?>"><?= e($event['title']) ?></a></h3>
                             <p><?= e($event['description']) ?></p>
                         </li>
                     <?php endforeach; ?>
@@ -152,6 +153,7 @@ require VIEW_DIR . '/header.php';
             <?php else: ?>
                 <p class="feed-empty">No upcoming events right now. Please check back soon.</p>
             <?php endif; ?>
+            <p><a href="<?= e(url('events.php')) ?>">All events</a></p>
         </div>
     </div>
 </section>

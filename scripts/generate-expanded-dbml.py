@@ -12,7 +12,7 @@ from schema_sql import ROOT, parse  # noqa: E402
 
 GROUPS = {
     'accounts': ['users', 'password_resets'],
-    'academics': ['departments', 'courses', 'faculty'],
+    'academics': ['departments', 'courses', 'faculty', 'saved_courses'],
     'admissions': ['admission_enquiries', 'enquiry_notes'],
     'public_content': ['news', 'events', 'gallery_images', 'testimonials', 'achievements', 'hero_slides'],
     'settings': ['site_settings'],
@@ -34,6 +34,7 @@ TABLE_NOTES = {
     'admission_enquiries': "Guests may enquire without an account (user_id NULL). "
                            "(course_id, preferred_department_id) must match courses (id, department_id).",
     'enquiry_notes': 'Append-only staff log of notes and status changes.',
+    'saved_courses': 'Private student shortlist. One row per user and course.',
     'site_settings': 'Key/value settings for the footer and Contact page.',
 }
 
